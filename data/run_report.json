@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T03:56:09+00:00",
+  "generated_at": "2026-11-29T03:04:12+00:00",
   "universe_count": 36,
   "updated_price_count": 34,
   "failed_price_count": 2,
@@ -9,36 +9,35 @@
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-11-26"
+      "date": "2026-11-27"
     },
     {
       "ticker": "SU.PA",
       "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
         "Baisse ≥10 % sur un mois"
       ],
-      "date": "2026-11-26"
+      "date": "2026-11-27"
     },
     {
-      "ticker": "LR.PA",
+      "ticker": "SAP.DE",
       "triggers": [
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
       ],
-      "date": "2026-11-26"
+      "date": "2026-11-27"
     },
     {
       "ticker": "MC.PA",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-11-26"
+      "date": "2026-11-27"
     },
     {
       "ticker": "PUB.PA",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-11-26"
+      "date": "2026-11-27"
     },
     {
       "ticker": "SAN.PA",
@@ -47,22 +46,28 @@
         "Hausse ≥15 % sur un mois",
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-11-26"
+      "date": "2026-11-27"
     },
     {
       "ticker": "ASML.AS",
       "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
         "Baisse ≥10 % sur un mois"
       ],
-      "date": "2026-11-26"
+      "date": "2026-11-27"
     },
     {
       "ticker": "ADYEN.AS",
       "triggers": [
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
       ],
-      "date": "2026-11-26"
+      "date": "2026-11-27"
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "triggers": [
+        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
+      ],
+      "date": "2026-11-27"
     },
     {
       "ticker": "GOOGL",
