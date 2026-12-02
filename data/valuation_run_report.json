@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-01T10:58:06+00:00",
+  "generated_at": "2026-12-02T17:28:58+00:00",
   "companies": 36,
-  "financials_refreshed": 11,
-  "indicative_models": 24,
+  "financials_refreshed": 12,
+  "indicative_models": 17,
   "sector_blocked": 7,
-  "without_model": 5,
+  "without_model": 12,
   "model_changes": [],
   "data_errors": {
     "EF.PA": "Aucun historique financier agrégé",
