@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:16:29+00:00",
+  "generated_at": "2026-12-07T03:32:48+00:00",
   "universe_count": 36,
   "updated_price_count": 34,
   "failed_price_count": 2,
@@ -93,26 +93,18 @@
       "date": "2026-12-04"
     },
     {
-      "ticker": "005930.KS",
-      "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
-      ],
-      "date": "2026-12-04"
-    },
-    {
       "ticker": "6758.T",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     },
     {
       "ticker": "9984.T",
       "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
         "Baisse ≥10 % sur un mois"
       ],
-      "date": "2026-12-04"
+      "date": "2026-12-07"
     }
   ],
   "status": "partial",
