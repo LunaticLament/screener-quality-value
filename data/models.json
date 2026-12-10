@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T06:47:07+00:00",
+  "generated_at": "2026-12-10T10:27:41+00:00",
   "universe_count": 36,
   "objective": "PRE-VALORISATIONS AUTOMATIQUES; aucune valeur intrinsèque validée et aucun ordre de bourse",
   "benchmark_world_assumption": 0.07,
@@ -12,8 +12,8 @@
       "model": "corporate",
       "region": "Europe",
       "currency": "EUR",
-      "price": 195.0,
-      "price_asof": "2026-12-07",
+      "price": 188.9199981689453,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/AI.PA/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
@@ -83,12 +83,12 @@
       "screening_evidence": {
         "why_examined": "Moat et avenir économique à examiner",
         "signals": [],
-        "market_asof": "2026-12-07",
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/AI.PA/",
-        "return_5d": 0.014146043467709868,
-        "return_1m": 0.03844925587196846,
-        "fcf_yield": 0.021693691435525696,
+        "return_5d": -0.029487338873822044,
+        "return_1m": -0.016860977474070116,
+        "fcf_yield": 0.022260951634843807,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -99,8 +99,8 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
-      "financial_update_applied": true,
+      "computed_at": "2026-12-10T10:27:41+00:00",
+      "financial_update_applied": false,
       "deep_research": {
         "ticker": "AI.PA",
         "status": "en_attente_de_sources",
@@ -116,8 +116,8 @@
       "model": "corporate",
       "region": "Europe",
       "currency": "EUR",
-      "price": 118.19999694824219,
-      "price_asof": "2026-12-07",
+      "price": 118.75,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/DG.PA/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
@@ -189,12 +189,12 @@
         "signals": [
           "FCF yield historique ≥6 % (non normalisé)"
         ],
-        "market_asof": "2026-12-07",
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/DG.PA/",
-        "return_5d": 0.02737934648352236,
-        "return_1m": 0.05913977208208987,
-        "fcf_yield": 0.12302795144942962,
+        "return_5d": 0.005929664804288803,
+        "return_1m": 0.034858387799564294,
+        "fcf_yield": 0.12266534581985747,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -205,8 +205,8 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
-      "financial_update_applied": true,
+      "computed_at": "2026-12-10T10:27:41+00:00",
+      "financial_update_applied": false,
       "deep_research": {
         "ticker": "DG.PA",
         "status": "en_attente_de_sources",
@@ -222,8 +222,8 @@
       "model": "corporate",
       "region": "Europe",
       "currency": "EUR",
-      "price": 228.0500030517578,
-      "price_asof": "2026-12-07",
+      "price": 230.39999389648438,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/SU.PA/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
@@ -293,12 +293,12 @@
       "screening_evidence": {
         "why_examined": "Moat et avenir économique à examiner",
         "signals": [],
-        "market_asof": "2026-12-07",
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/SU.PA/",
-        "return_5d": 0.01198134845845944,
-        "return_1m": -0.0026240579958125565,
-        "fcf_yield": 0.03441742156352803,
+        "return_5d": -0.03152585200680336,
+        "return_1m": -0.04989693238563142,
+        "fcf_yield": 0.03388711964023873,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -309,7 +309,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": false,
       "deep_research": {
         "ticker": "SU.PA",
@@ -326,15 +326,15 @@
       "model": "corporate",
       "region": "Europe",
       "currency": "EUR",
-      "price": 189.22000122070312,
-      "price_asof": "2026-12-07",
+      "price": 186.77999877929688,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/SAP.DE/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
       "source_url": "https://finance.yahoo.com/quote/SAP.DE/financials/",
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
-      "last_fetch": "2026-12-09T06:47:09+00:00",
+      "last_fetch": "2026-12-10T10:27:42+00:00",
       "financial_asof": "2025-12-31",
       "coverage_years": 0,
       "scenarios": {},
@@ -399,12 +399,12 @@
         "signals": [
           "Baisse ≥10 % sur un mois"
         ],
-        "market_asof": "2026-12-07",
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/SAP.DE/",
-        "return_5d": -0.016323556766923097,
-        "return_1m": -0.10215895031694844,
-        "fcf_yield": 0.03819246715831083,
+        "return_5d": 0.004085552571662099,
+        "return_1m": -0.1145769069381668,
+        "fcf_yield": 0.03904309803409657,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -415,7 +415,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": true,
       "deep_research": {
         "ticker": "SAP.DE",
@@ -432,8 +432,8 @@
       "model": "utility",
       "region": "Europe",
       "currency": "EUR",
-      "price": 36.34000015258789,
-      "price_asof": "2026-12-07",
+      "price": 36.349998474121094,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/VIE.PA/",
       "status": "modèle_sectoriel_requis",
       "validation": "Aucune recommandation",
@@ -457,11 +457,11 @@
       "screening_evidence": {
         "why_examined": "Étude économique spécifique requise",
         "signals": [],
-        "market_asof": "2026-12-07",
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/VIE.PA/",
-        "return_5d": 0.03532768468297909,
-        "return_1m": 0.075784531255223,
+        "return_5d": 0.020207616739315037,
+        "return_1m": 0.05976674293466333,
         "fcf_yield": null,
         "quality_grade": null,
         "quality_source_url": null,
@@ -473,7 +473,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": false
     },
     {
@@ -482,8 +482,8 @@
       "model": "corporate",
       "region": "Europe",
       "currency": "EUR",
-      "price": 131.0,
-      "price_asof": "2026-12-07",
+      "price": 133.75,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/LR.PA/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
@@ -553,12 +553,12 @@
       "screening_evidence": {
         "why_examined": "Moat et avenir économique à examiner",
         "signals": [],
-        "market_asof": "2026-12-07",
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/LR.PA/",
-        "return_5d": 0.0234375,
-        "return_1m": 0.010412697007864846,
-        "fcf_yield": 0.038592639768705896,
+        "return_5d": -0.009626086800305966,
+        "return_1m": -0.03499282748871835,
+        "fcf_yield": 0.03788570789666968,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -569,7 +569,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": false
     },
     {
@@ -578,8 +578,8 @@
       "model": "corporate",
       "region": "Europe",
       "currency": "EUR",
-      "price": 171.39999389648438,
-      "price_asof": "2026-12-07",
+      "price": 172.4499969482422,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/EL.PA/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
@@ -648,15 +648,13 @@
       ],
       "screening_evidence": {
         "why_examined": "Moat et avenir économique à examiner",
-        "signals": [
-          "Baisse ≥10 % sur un mois"
-        ],
-        "market_asof": "2026-12-07",
+        "signals": [],
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/EL.PA/",
-        "return_5d": 0.020238058907645184,
-        "return_1m": -0.1155831207561494,
-        "fcf_yield": 0.048215731438539355,
+        "return_5d": 0.020112356315328705,
+        "return_1m": -0.0553273400967953,
+        "fcf_yield": 0.04764256642744692,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -667,8 +665,8 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
-      "financial_update_applied": true
+      "computed_at": "2026-12-10T10:27:41+00:00",
+      "financial_update_applied": false
     },
     {
       "ticker": "OR.PA",
@@ -676,8 +674,8 @@
       "model": "corporate",
       "region": "Europe",
       "currency": "EUR",
-      "price": 464.5,
-      "price_asof": "2026-12-07",
+      "price": 463.5,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/OR.PA/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
@@ -747,12 +745,12 @@
       "screening_evidence": {
         "why_examined": "Moat et avenir économique à examiner",
         "signals": [],
-        "market_asof": "2026-12-07",
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/OR.PA/",
-        "return_5d": 0.04124634307271169,
-        "return_1m": 0.032681219666456096,
-        "fcf_yield": 0.028887732163397562,
+        "return_5d": 0.013779500491605257,
+        "return_1m": 0.037725302437641606,
+        "fcf_yield": 0.028971871573914367,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -763,7 +761,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": false,
       "deep_research": {
         "ticker": "OR.PA",
@@ -780,8 +778,8 @@
       "model": "corporate",
       "region": "Europe",
       "currency": "EUR",
-      "price": 399.0,
-      "price_asof": "2026-12-07",
+      "price": 394.3999938964844,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/MC.PA/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
@@ -853,12 +851,12 @@
         "signals": [
           "FCF yield historique ≥6 % (non normalisé)"
         ],
-        "market_asof": "2026-12-07",
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/MC.PA/",
-        "return_5d": 0.008212255211623498,
-        "return_1m": -0.023853211009174258,
-        "fcf_yield": 0.07328834909922989,
+        "return_5d": -0.011033084330906662,
+        "return_1m": -0.021582763769041224,
+        "fcf_yield": 0.07340912931720965,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -869,7 +867,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": false,
       "deep_research": {
         "ticker": "MC.PA",
@@ -886,8 +884,8 @@
       "model": "corporate",
       "region": "Europe",
       "currency": "EUR",
-      "price": 1268.5,
-      "price_asof": "2026-12-07",
+      "price": 1257.5,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/RMS.PA/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
@@ -957,12 +955,12 @@
       "screening_evidence": {
         "why_examined": "Moat et avenir économique à examiner",
         "signals": [],
-        "market_asof": "2026-12-07",
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/RMS.PA/",
-        "return_5d": -0.0003940110323088497,
-        "return_1m": -0.06899082568807335,
-        "fcf_yield": 0.03204144626507995,
+        "return_5d": -0.03008098727342845,
+        "return_1m": -0.07092722571111931,
+        "fcf_yield": 0.03202870504912027,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -973,8 +971,8 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
-      "financial_update_applied": true
+      "computed_at": "2026-12-10T10:27:41+00:00",
+      "financial_update_applied": false
     },
     {
       "ticker": "PUB.PA",
@@ -982,8 +980,8 @@
       "model": "corporate",
       "region": "Europe",
       "currency": "EUR",
-      "price": 106.05000305175781,
-      "price_asof": "2026-12-07",
+      "price": 107.6500015258789,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/PUB.PA/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
@@ -1055,12 +1053,12 @@
         "signals": [
           "FCF yield historique ≥6 % (non normalisé)"
         ],
-        "market_asof": "2026-12-07",
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/PUB.PA/",
-        "return_5d": 0.04637399751749216,
-        "return_1m": 0.030111764889843906,
-        "fcf_yield": 0.10168818463267625,
+        "return_5d": 0.03959438293856721,
+        "return_1m": 0.02915872940966069,
+        "fcf_yield": 0.1001767918236554,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -1071,7 +1069,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": false
     },
     {
@@ -1123,7 +1121,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": false
     },
     {
@@ -1132,8 +1130,8 @@
       "model": "bank",
       "region": "Europe",
       "currency": "EUR",
-      "price": 94.23999786376953,
-      "price_asof": "2026-12-07",
+      "price": 94.13999938964844,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/BNP.PA/",
       "status": "modèle_sectoriel_requis",
       "validation": "Aucune recommandation",
@@ -1157,11 +1155,11 @@
       "screening_evidence": {
         "why_examined": "Étude économique spécifique requise",
         "signals": [],
-        "market_asof": "2026-12-07",
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/BNP.PA/",
-        "return_5d": 0.03174952531365394,
-        "return_1m": 0.025127788000928408,
+        "return_5d": 0.006844913258271967,
+        "return_1m": -0.017019915532553997,
         "fcf_yield": null,
         "quality_grade": null,
         "quality_source_url": null,
@@ -1173,7 +1171,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": false
     },
     {
@@ -1182,8 +1180,8 @@
       "model": "bank",
       "region": "Europe",
       "currency": "EUR",
-      "price": 69.80000305175781,
-      "price_asof": "2026-12-07",
+      "price": 67.95999908447266,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/GLE.PA/",
       "status": "modèle_sectoriel_requis",
       "validation": "Aucune recommandation",
@@ -1206,14 +1204,12 @@
       "normalization": "non réalisée",
       "screening_evidence": {
         "why_examined": "Étude économique spécifique requise",
-        "signals": [
-          "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
-        ],
-        "market_asof": "2026-12-07",
+        "signals": [],
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/GLE.PA/",
-        "return_5d": 0.08166750925387767,
-        "return_1m": 0.08368264373844814,
+        "return_5d": -0.007158478971738158,
+        "return_1m": 0.0051767263860593715,
         "fcf_yield": null,
         "quality_grade": null,
         "quality_source_url": null,
@@ -1225,7 +1221,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": false
     },
     {
@@ -1234,8 +1230,8 @@
       "model": "insurance",
       "region": "Europe",
       "currency": "EUR",
-      "price": 47.150001525878906,
-      "price_asof": "2026-12-07",
+      "price": 47.08000183105469,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/CS.PA/",
       "status": "modèle_sectoriel_requis",
       "validation": "Aucune recommandation",
@@ -1259,11 +1255,11 @@
       "screening_evidence": {
         "why_examined": "Étude économique spécifique requise",
         "signals": [],
-        "market_asof": "2026-12-07",
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/CS.PA/",
-        "return_5d": 0.030826405677109925,
-        "return_1m": 0.05528203231495943,
+        "return_5d": 0.022589072433675694,
+        "return_1m": 0.02081532787083895,
         "fcf_yield": null,
         "quality_grade": null,
         "quality_source_url": null,
@@ -1275,7 +1271,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": false
     },
     {
@@ -1284,8 +1280,8 @@
       "model": "utility",
       "region": "Europe",
       "currency": "EUR",
-      "price": 26.510000228881836,
-      "price_asof": "2026-12-07",
+      "price": 26.40999984741211,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/ENGI.PA/",
       "status": "modèle_sectoriel_requis",
       "validation": "Aucune recommandation",
@@ -1309,12 +1305,12 @@
       "screening_evidence": {
         "why_examined": "Étude économique spécifique requise",
         "signals": [],
-        "market_asof": "2026-12-07",
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/ENGI.PA/",
-        "return_5d": 0.04948535188731995,
-        "return_1m": 0.0954545203767092,
-        "fcf_yield": -0.131397563187618,
+        "return_5d": 0.006862383084907719,
+        "return_1m": 0.06663972549586639,
+        "fcf_yield": -0.13030300160122432,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -1325,7 +1321,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": false
     },
     {
@@ -1334,8 +1330,8 @@
       "model": "corporate",
       "region": "Europe",
       "currency": "EUR",
-      "price": 99.0199966430664,
-      "price_asof": "2026-12-07",
+      "price": 98.06999969482422,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/SAN.PA/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
@@ -1405,15 +1401,14 @@
       "screening_evidence": {
         "why_examined": "Moat et avenir économique à examiner",
         "signals": [
-          "Hausse ≥15 % sur un mois",
           "FCF yield historique ≥6 % (non normalisé)"
         ],
-        "market_asof": "2026-12-07",
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/SAN.PA/",
-        "return_5d": 0.010923938010836576,
-        "return_1m": 0.18246953868036608,
-        "fcf_yield": 0.06078078210326914,
+        "return_5d": -0.02359620359392789,
+        "return_1m": 0.1323172728751023,
+        "fcf_yield": 0.061251809471535516,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -1424,8 +1419,8 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
-      "financial_update_applied": true
+      "computed_at": "2026-12-10T10:27:41+00:00",
+      "financial_update_applied": false
     },
     {
       "ticker": "ASML.AS",
@@ -1433,15 +1428,15 @@
       "model": "corporate",
       "region": "Europe",
       "currency": "EUR",
-      "price": 1222.5999755859375,
-      "price_asof": "2026-12-07",
+      "price": 1189.4000244140625,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/ASML.AS/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
       "source_url": "https://finance.yahoo.com/quote/ASML.AS/financials/",
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
-      "last_fetch": "2026-12-05T03:40:00+00:00",
+      "last_fetch": "2026-12-10T10:27:43+00:00",
       "financial_asof": "2025-12-31",
       "coverage_years": 0,
       "scenarios": {},
@@ -1503,12 +1498,15 @@
       ],
       "screening_evidence": {
         "why_examined": "Données financières insuffisantes",
-        "signals": [],
-        "market_asof": "2026-12-07",
+        "signals": [
+          "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
+          "Baisse ≥10 % sur un mois"
+        ],
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/ASML.AS/",
-        "return_5d": 0.0004909783845641336,
-        "return_1m": -0.04752259361188815,
+        "return_5d": -0.05887009142233446,
+        "return_1m": -0.1527283209549971,
         "fcf_yield": null,
         "quality_grade": null,
         "quality_source_url": null,
@@ -1520,8 +1518,8 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
-      "financial_update_applied": false
+      "computed_at": "2026-12-10T10:27:41+00:00",
+      "financial_update_applied": true
     },
     {
       "ticker": "ADYEN.AS",
@@ -1529,8 +1527,8 @@
       "model": "corporate",
       "region": "Europe",
       "currency": "EUR",
-      "price": 848.0,
-      "price_asof": "2026-12-07",
+      "price": 829.4000244140625,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/ADYEN.AS/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
@@ -1600,12 +1598,12 @@
       "screening_evidence": {
         "why_examined": "Moat et avenir économique à examiner",
         "signals": [],
-        "market_asof": "2026-12-07",
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/ADYEN.AS/",
-        "return_5d": -0.013379872018615457,
-        "return_1m": -0.0590324139884828,
-        "fcf_yield": 0.03356884356262254,
+        "return_5d": -0.011913271037823026,
+        "return_1m": -0.051680713964796676,
+        "fcf_yield": 0.034552350498240444,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -1616,7 +1614,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": false
     },
     {
@@ -1625,8 +1623,8 @@
       "model": "corporate",
       "region": "Europe",
       "currency": "CHF",
-      "price": 87.5999984741211,
-      "price_asof": "2026-12-08",
+      "price": 86.7699966430664,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/NESN.SW/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
@@ -1696,12 +1694,12 @@
       "screening_evidence": {
         "why_examined": "Moat et avenir économique à examiner",
         "signals": [],
-        "market_asof": "2026-12-08",
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/NESN.SW/",
-        "return_5d": 0.012482684615790829,
-        "return_1m": 0.017067238680827712,
-        "fcf_yield": 0.04878699001836785,
+        "return_5d": -0.005729345929105456,
+        "return_1m": 0.01001039395062131,
+        "fcf_yield": 0.049253664474214004,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -1712,8 +1710,8 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
-      "financial_update_applied": true
+      "computed_at": "2026-12-10T10:27:41+00:00",
+      "financial_update_applied": false
     },
     {
       "ticker": "ROG.SW",
@@ -1764,7 +1762,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": false
     },
     {
@@ -1773,8 +1771,8 @@
       "model": "corporate",
       "region": "Europe",
       "currency": "DKK",
-      "price": 282.75,
-      "price_asof": "2026-12-07",
+      "price": 288.5,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/NOVO-B.CO/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
@@ -1844,12 +1842,12 @@
       "screening_evidence": {
         "why_examined": "Moat et avenir économique à examiner",
         "signals": [],
-        "market_asof": "2026-12-07",
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/NOVO-B.CO/",
-        "return_5d": 0.008920606601248826,
-        "return_1m": 0.049359759474606246,
-        "fcf_yield": 0.02335827892850993,
+        "return_5d": 0.0013883855883731755,
+        "return_1m": 0.057939079888905676,
+        "fcf_yield": 0.02281581427701704,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -1860,7 +1858,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": false
     },
     {
@@ -1869,15 +1867,15 @@
       "model": "corporate",
       "region": "Amérique du Nord",
       "currency": "USD",
-      "price": 476.8800048828125,
-      "price_asof": "2026-12-08",
+      "price": 457.8900146484375,
+      "price_asof": "2026-12-09",
       "market_url": "https://finance.yahoo.com/quote/MSFT/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
       "source_url": "https://finance.yahoo.com/quote/MSFT/financials/",
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
-      "last_fetch": "2026-12-09T06:47:12+00:00",
+      "last_fetch": "2026-12-10T10:27:44+00:00",
       "financial_asof": "2026-06-30",
       "coverage_years": 0,
       "scenarios": {},
@@ -1942,12 +1940,12 @@
         "signals": [
           "Baisse ≥10 % sur un mois"
         ],
-        "market_asof": "2026-12-08",
+        "market_asof": "2026-12-09",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/MSFT/",
-        "return_5d": 0.002986609711131738,
-        "return_1m": -0.1012607790129515,
-        "fcf_yield": 0.0189153809417071,
+        "return_5d": -0.0391362604651615,
+        "return_1m": -0.16011221834997735,
+        "fcf_yield": 0.019699855993604853,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -1958,7 +1956,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": true
     },
     {
@@ -1967,8 +1965,8 @@
       "model": "corporate",
       "region": "Amérique du Nord",
       "currency": "USD",
-      "price": 284.54998779296875,
-      "price_asof": "2026-12-08",
+      "price": 282.5400085449219,
+      "price_asof": "2026-12-09",
       "market_url": "https://finance.yahoo.com/quote/GOOGL/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
@@ -2037,15 +2035,13 @@
       ],
       "screening_evidence": {
         "why_examined": "Moat et avenir économique à examiner",
-        "signals": [
-          "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
-        ],
-        "market_asof": "2026-12-08",
+        "signals": [],
+        "market_asof": "2026-12-09",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/GOOGL/",
-        "return_5d": -0.0514368378833836,
-        "return_1m": -0.000807679567785824,
-        "fcf_yield": 0.020943570264692846,
+        "return_5d": -0.031169619674571214,
+        "return_1m": -0.019468976124906168,
+        "fcf_yield": 0.0210925624073787,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -2056,8 +2052,8 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
-      "financial_update_applied": true
+      "computed_at": "2026-12-10T10:27:41+00:00",
+      "financial_update_applied": false
     },
     {
       "ticker": "AMZN",
@@ -2065,8 +2061,8 @@
       "model": "corporate",
       "region": "Amérique du Nord",
       "currency": "USD",
-      "price": 259.42999267578125,
-      "price_asof": "2026-12-08",
+      "price": 257.54998779296875,
+      "price_asof": "2026-12-09",
       "market_url": "https://finance.yahoo.com/quote/AMZN/",
       "status": "prévalorisation_indicative",
       "validation": "Aucune recommandation",
@@ -2158,7 +2154,7 @@
               "cumulative_pv": 4.099288430961778
             }
           ],
-          "irr": -0.2834738564358309
+          "irr": -0.2829213263642397
         },
         "central": {
           "value": 9.734430688034774,
@@ -2241,7 +2237,7 @@
               "cumulative_pv": 5.039209377991462
             }
           ],
-          "irr": -0.24508987130623489
+          "irr": -0.24451173827182043
         },
         "optimiste": {
           "value": 14.59371266321144,
@@ -2324,7 +2320,7 @@
               "cumulative_pv": 6.115492906044368
             }
           ],
-          "irr": -0.20919436612580683
+          "irr": -0.20859159383300335
         }
       },
       "warnings": [
@@ -2401,9 +2397,9 @@
       "reverse_growth": null,
       "theoretical_fair_price": 9.734430688034774,
       "theoretical_safety_price": 7.787544550427819,
-      "margin_safety_at_price": -25.65076171271769,
-      "upside_to_model": -0.9624776203104618,
-      "world_spread": -0.3150898713062349,
+      "margin_safety_at_price": -25.45763229990844,
+      "upside_to_model": -0.9622037229686853,
+      "world_spread": -0.31451173827182044,
       "assumptions": {
         "prudent": {
           "growth": 0.0,
@@ -2424,12 +2420,12 @@
       "screening_evidence": {
         "why_examined": "Moat et avenir économique à examiner",
         "signals": [],
-        "market_asof": "2026-12-08",
+        "market_asof": "2026-12-09",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/AMZN/",
-        "return_5d": -0.011620002220686265,
-        "return_1m": 0.0005013686422394859,
-        "fcf_yield": 0.0027430688498309135,
+        "return_5d": -0.018745050500446614,
+        "return_1m": -0.03514031821147068,
+        "fcf_yield": 0.002763092071924912,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -2440,7 +2436,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": false
     },
     {
@@ -2449,8 +2445,8 @@
       "model": "corporate",
       "region": "Amérique du Nord",
       "currency": "USD",
-      "price": 437.4700012207031,
-      "price_asof": "2026-12-08",
+      "price": 439.7200012207031,
+      "price_asof": "2026-12-09",
       "market_url": "https://finance.yahoo.com/quote/V/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
@@ -2520,12 +2516,12 @@
       "screening_evidence": {
         "why_examined": "Moat et avenir économique à examiner",
         "signals": [],
-        "market_asof": "2026-12-08",
+        "market_asof": "2026-12-09",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/V/",
-        "return_5d": 0.029413840892520415,
-        "return_1m": 0.035064491986834145,
-        "fcf_yield": 0.027022969259533847,
+        "return_5d": 0.015261748961467925,
+        "return_1m": 0.041595597418671026,
+        "fcf_yield": 0.026884695974854583,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -2536,7 +2532,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": false,
       "deep_research": {
         "ticker": "V",
@@ -2553,8 +2549,8 @@
       "model": "corporate",
       "region": "Amérique du Nord",
       "currency": "USD",
-      "price": 677.4299926757812,
-      "price_asof": "2026-12-08",
+      "price": 676.7000122070312,
+      "price_asof": "2026-12-09",
       "market_url": "https://finance.yahoo.com/quote/MA/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
@@ -2624,12 +2620,12 @@
       "screening_evidence": {
         "why_examined": "Moat et avenir économique à examiner",
         "signals": [],
-        "market_asof": "2026-12-08",
+        "market_asof": "2026-12-09",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/MA/",
-        "return_5d": 0.024205512653523442,
-        "return_1m": 0.03788873909336754,
-        "fcf_yield": 0.02784495084630139,
+        "return_5d": 0.006709427020997971,
+        "return_1m": 0.03185376058035927,
+        "fcf_yield": 0.02787498912382485,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -2640,7 +2636,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": false
     },
     {
@@ -2649,8 +2645,8 @@
       "model": "corporate",
       "region": "Amérique du Nord",
       "currency": "USD",
-      "price": 478.6099853515625,
-      "price_asof": "2026-12-08",
+      "price": 474.9700012207031,
+      "price_asof": "2026-12-09",
       "market_url": "https://finance.yahoo.com/quote/SPGI/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
@@ -2720,12 +2716,12 @@
       "screening_evidence": {
         "why_examined": "Moat et avenir économique à examiner",
         "signals": [],
-        "market_asof": "2026-12-08",
+        "market_asof": "2026-12-09",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/SPGI/",
-        "return_5d": 0.0394170921107162,
-        "return_1m": 0.023108161266942595,
-        "fcf_yield": 0.039322796153635875,
+        "return_5d": 0.014893165001502506,
+        "return_1m": 0.008236228561367298,
+        "fcf_yield": 0.03962414966249465,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -2736,7 +2732,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": false
     },
     {
@@ -2745,8 +2741,8 @@
       "model": "holding",
       "region": "Amérique du Nord",
       "currency": "USD",
-      "price": 577.3699951171875,
-      "price_asof": "2026-12-08",
+      "price": 571.489990234375,
+      "price_asof": "2026-12-09",
       "market_url": "https://finance.yahoo.com/quote/BRK-B/",
       "status": "modèle_sectoriel_requis",
       "validation": "Aucune recommandation",
@@ -2770,11 +2766,11 @@
       "screening_evidence": {
         "why_examined": "Étude économique spécifique requise",
         "signals": [],
-        "market_asof": "2026-12-08",
+        "market_asof": "2026-12-09",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/BRK-B/",
-        "return_5d": 0.006362031305253701,
-        "return_1m": 0.011350663529717586,
+        "return_5d": -0.007761010430848092,
+        "return_1m": -0.006536305546501531,
         "fcf_yield": null,
         "quality_grade": null,
         "quality_source_url": null,
@@ -2786,7 +2782,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": false
     },
     {
@@ -2795,8 +2791,8 @@
       "model": "corporate",
       "region": "Amérique du Nord",
       "currency": "USD",
-      "price": 1085.8599853515625,
-      "price_asof": "2026-12-08",
+      "price": 1081.25,
+      "price_asof": "2026-12-09",
       "market_url": "https://finance.yahoo.com/quote/COST/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
@@ -2866,12 +2862,12 @@
       "screening_evidence": {
         "why_examined": "Moat et avenir économique à examiner",
         "signals": [],
-        "market_asof": "2026-12-08",
+        "market_asof": "2026-12-09",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/COST/",
-        "return_5d": 0.00817032131829487,
-        "return_1m": 0.03065788845576134,
-        "fcf_yield": 0.019498046045433166,
+        "return_5d": -0.00829140755085056,
+        "return_1m": 0.014134522810298478,
+        "fcf_yield": 0.019581177452624974,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -2882,8 +2878,8 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
-      "financial_update_applied": true
+      "computed_at": "2026-12-10T10:27:41+00:00",
+      "financial_update_applied": false
     },
     {
       "ticker": "ADBE",
@@ -2891,15 +2887,15 @@
       "model": "corporate",
       "region": "Amérique du Nord",
       "currency": "USD",
-      "price": 220.5800018310547,
-      "price_asof": "2026-12-08",
+      "price": 208.10000610351562,
+      "price_asof": "2026-12-09",
       "market_url": "https://finance.yahoo.com/quote/ADBE/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
       "source_url": "https://finance.yahoo.com/quote/ADBE/financials/",
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
-      "last_fetch": "2026-12-08T07:45:25+00:00",
+      "last_fetch": "2026-12-10T10:27:44+00:00",
       "financial_asof": "2025-11-30",
       "coverage_years": 0,
       "scenarios": {},
@@ -2962,14 +2958,16 @@
       "screening_evidence": {
         "why_examined": "Moat et avenir économique à examiner",
         "signals": [
+          "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
+          "Baisse ≥10 % sur un mois",
           "FCF yield historique ≥6 % (non normalisé)"
         ],
-        "market_asof": "2026-12-08",
+        "market_asof": "2026-12-09",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/ADBE/",
-        "return_5d": -0.011472607177539063,
-        "return_1m": -0.07822816958616674,
-        "fcf_yield": 0.11475865336940815,
+        "return_5d": -0.06602033847789868,
+        "return_1m": -0.12312489600079835,
+        "fcf_yield": 0.12164085312178896,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -2980,8 +2978,8 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
-      "financial_update_applied": false
+      "computed_at": "2026-12-10T10:27:41+00:00",
+      "financial_update_applied": true
     },
     {
       "ticker": "DHR",
@@ -2989,8 +2987,8 @@
       "model": "corporate",
       "region": "Amérique du Nord",
       "currency": "USD",
-      "price": 235.6199951171875,
-      "price_asof": "2026-12-08",
+      "price": 230.64999389648438,
+      "price_asof": "2026-12-09",
       "market_url": "https://finance.yahoo.com/quote/DHR/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
@@ -3060,12 +3058,12 @@
       "screening_evidence": {
         "why_examined": "Moat et avenir économique à examiner",
         "signals": [],
-        "market_asof": "2026-12-08",
+        "market_asof": "2026-12-09",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/DHR/",
-        "return_5d": 0.04817830933100886,
-        "return_1m": 0.023322454363463585,
-        "fcf_yield": 0.031731491675997814,
+        "return_5d": 0.008614663651385301,
+        "return_1m": -0.019011574147384636,
+        "fcf_yield": 0.03241523434853536,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -3076,7 +3074,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": false
     },
     {
@@ -3085,15 +3083,15 @@
       "model": "corporate",
       "region": "Asie",
       "currency": "USD",
-      "price": 337.6400146484375,
-      "price_asof": "2026-12-08",
+      "price": 341.42999267578125,
+      "price_asof": "2026-12-09",
       "market_url": "https://finance.yahoo.com/quote/TSM/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
       "source_url": "https://finance.yahoo.com/quote/TSM/financials/",
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
-      "last_fetch": "2026-12-09T06:47:13+00:00",
+      "last_fetch": "2026-12-10T10:27:45+00:00",
       "financial_asof": "2025-12-31",
       "coverage_years": 0,
       "scenarios": {},
@@ -3159,11 +3157,11 @@
           "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
           "Baisse ≥10 % sur un mois"
         ],
-        "market_asof": "2026-12-08",
+        "market_asof": "2026-12-09",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/TSM/",
-        "return_5d": -0.10752799716700856,
-        "return_1m": -0.1006818334411983,
+        "return_5d": -0.07873504176661883,
+        "return_1m": -0.12142968203984517,
         "fcf_yield": null,
         "quality_grade": null,
         "quality_source_url": null,
@@ -3175,7 +3173,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": true
     },
     {
@@ -3184,15 +3182,15 @@
       "model": "corporate",
       "region": "Asie",
       "currency": "KRW",
-      "price": 182200.0,
-      "price_asof": "2026-12-09",
+      "price": 186900.0,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/005930.KS/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
       "source_url": "https://finance.yahoo.com/quote/005930.KS/financials/",
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
-      "last_fetch": "2026-12-09T06:47:14+00:00",
+      "last_fetch": "2026-12-10T10:27:45+00:00",
       "financial_asof": "2025-12-31",
       "coverage_years": 0,
       "scenarios": {},
@@ -3257,12 +3255,12 @@
         "signals": [
           "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
         ],
-        "market_asof": "2026-12-09",
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/005930.KS/",
-        "return_5d": -0.06803069053708444,
-        "return_1m": -0.08396178984414282,
-        "fcf_yield": 0.02795006221832106,
+        "return_5d": -0.07014925373134329,
+        "return_1m": -0.09271844660194173,
+        "fcf_yield": 0.02724719788333648,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -3273,7 +3271,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": true
     },
     {
@@ -3282,15 +3280,15 @@
       "model": "corporate",
       "region": "Asie",
       "currency": "JPY",
-      "price": 4200.0,
-      "price_asof": "2026-12-09",
+      "price": 4118.0,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/6758.T/",
       "status": "non_modélisable",
       "validation": "Aucune recommandation",
       "source_url": "https://finance.yahoo.com/quote/6758.T/financials/",
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
-      "last_fetch": "2026-12-03T21:35:21+00:00",
+      "last_fetch": "2026-12-10T10:27:46+00:00",
       "financial_asof": "2026-03-31",
       "coverage_years": 0,
       "scenarios": {},
@@ -3353,14 +3351,15 @@
       "screening_evidence": {
         "why_examined": "Moat et avenir économique à examiner",
         "signals": [
+          "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
           "FCF yield historique ≥6 % (non normalisé)"
         ],
-        "market_asof": "2026-12-09",
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/6758.T/",
-        "return_5d": -0.025295892318403346,
-        "return_1m": -0.02257388875959976,
-        "fcf_yield": 0.06092262404787896,
+        "return_5d": -0.050933394791426556,
+        "return_1m": -0.028085909841869205,
+        "fcf_yield": 0.06213574658573482,
         "quality_grade": null,
         "quality_source_url": null,
         "quality_verification": "Non vérifiée",
@@ -3371,8 +3370,8 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
-      "financial_update_applied": false
+      "computed_at": "2026-12-10T10:27:41+00:00",
+      "financial_update_applied": true
     },
     {
       "ticker": "9984.T",
@@ -3380,8 +3379,8 @@
       "model": "holding",
       "region": "Asie",
       "currency": "JPY",
-      "price": 3300.0,
-      "price_asof": "2026-12-09",
+      "price": 3458.0,
+      "price_asof": "2026-12-10",
       "market_url": "https://finance.yahoo.com/quote/9984.T/",
       "status": "modèle_sectoriel_requis",
       "validation": "Aucune recommandation",
@@ -3405,13 +3404,13 @@
       "screening_evidence": {
         "why_examined": "Étude économique spécifique requise",
         "signals": [
-          "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
+          "Baisse ≥10 % sur un mois"
         ],
-        "market_asof": "2026-12-09",
+        "market_asof": "2026-12-10",
         "market_source": "Yahoo Finance via yfinance",
         "market_url": "https://finance.yahoo.com/quote/9984.T/",
-        "return_5d": 0.05263157894736836,
-        "return_1m": -0.02941176470588236,
+        "return_5d": 0.014373716632443578,
+        "return_1m": -0.10692148760330578,
         "fcf_yield": null,
         "quality_grade": null,
         "quality_source_url": null,
@@ -3423,7 +3422,7 @@
           "La durabilité du moat, le bilan, les besoins de CAPEX et la création de FCF/action restent à examiner."
         ]
       },
-      "computed_at": "2026-12-09T06:47:07+00:00",
+      "computed_at": "2026-12-10T10:27:41+00:00",
       "financial_update_applied": false
     }
   ]
