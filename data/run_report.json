@@ -1,16 +1,9 @@
 {
-  "generated_at": "2026-12-11T11:36:02+00:00",
+  "generated_at": "2026-12-12T11:52:14+00:00",
   "universe_count": 36,
   "updated_price_count": 34,
   "failed_price_count": 2,
   "signals": [
-    {
-      "ticker": "AI.PA",
-      "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
-      ],
-      "date": "2026-12-11"
-    },
     {
       "ticker": "DG.PA",
       "triggers": [
@@ -35,8 +28,7 @@
     {
       "ticker": "RMS.PA",
       "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
-        "Baisse ≥10 % sur un mois"
+        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
       ],
       "date": "2026-12-11"
     },
@@ -57,7 +49,6 @@
     {
       "ticker": "ASML.AS",
       "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
         "Baisse ≥10 % sur un mois"
       ],
       "date": "2026-12-11"
@@ -65,26 +56,31 @@
     {
       "ticker": "MSFT",
       "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
         "Baisse ≥10 % sur un mois"
       ],
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
       "ticker": "GOOGL",
       "triggers": [
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
       ],
-      "date": "2026-12-10"
+      "date": "2026-12-11"
+    },
+    {
+      "ticker": "COST",
+      "triggers": [
+        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
+      ],
+      "date": "2026-12-11"
     },
     {
       "ticker": "ADBE",
       "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
         "Baisse ≥10 % sur un mois",
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
       "ticker": "TSM",
@@ -92,7 +88,7 @@
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
         "Baisse ≥10 % sur un mois"
       ],
-      "date": "2026-12-10"
+      "date": "2026-12-11"
     },
     {
       "ticker": "005930.KS",
