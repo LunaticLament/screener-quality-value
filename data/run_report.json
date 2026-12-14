@@ -1,57 +1,50 @@
 {
-  "generated_at": "2026-12-13T09:41:37+00:00",
+  "generated_at": "2026-12-14T10:00:27+00:00",
   "universe_count": 36,
   "updated_price_count": 34,
   "failed_price_count": 2,
   "signals": [
     {
+      "ticker": "AI.PA",
+      "triggers": [
+        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
+      ],
+      "date": "2026-12-14"
+    },
+    {
       "ticker": "DG.PA",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     {
       "ticker": "SAP.DE",
       "triggers": [
         "Baisse ≥10 % sur un mois"
       ],
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     {
       "ticker": "MC.PA",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-11"
-    },
-    {
-      "ticker": "RMS.PA",
-      "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
-      ],
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     {
       "ticker": "PUB.PA",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     {
       "ticker": "SAN.PA",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-11"
-    },
-    {
-      "ticker": "ASML.AS",
-      "triggers": [
-        "Baisse ≥10 % sur un mois"
-      ],
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     {
       "ticker": "MSFT",
@@ -96,21 +89,21 @@
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
         "Baisse ≥10 % sur un mois"
       ],
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     {
       "ticker": "6758.T",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     },
     {
       "ticker": "9984.T",
       "triggers": [
-        "Baisse ≥10 % sur un mois"
+        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
       ],
-      "date": "2026-12-11"
+      "date": "2026-12-14"
     }
   ],
   "status": "partial",
