@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T09:52:23+00:00",
+  "generated_at": "2026-12-17T02:29:07+00:00",
   "methodology": "Sélection préliminaire, sans recommandation de transaction",
   "universe_scope": "Liste initiale limitée de sociétés mondiales; non exhaustive",
   "data_feed": "Yahoo Finance via yfinance, source secondaire non rapprochée aux émetteurs",
@@ -17,21 +17,21 @@
       "model": "corporate",
       "currency": "EUR",
       "origin": "Portefeuille / watchlist",
-      "price": 182.4600067138672,
-      "price_asof": "2026-12-16",
+      "price": 184.5800018310547,
+      "price_asof": "2026-12-15",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/AI.PA/",
-      "market_cap": 117737545728.0,
-      "return_5d": -0.05441542099223717,
-      "return_1m": -0.04441183418409833,
-      "return_3m": 0.11828881232269706,
+      "market_cap": 115536723968.0,
+      "return_5d": -0.04786959016857317,
+      "return_1m": -0.04481475582661232,
+      "return_3m": 0.1170418524265342,
       "financial_asof": "2025-12-31",
       "financial_currency": "EUR",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/AI.PA/",
       "fcf_latest": 2675000000.0,
       "fcf_previous": 2797100000.0,
-      "fcf_yield": 0.02272002514966506,
+      "fcf_yield": 0.023152811574793222,
       "fcfps_cagr_3y": 0.049257790959771564,
       "fcf_margin": 0.09929399187830826,
       "operating_margin": 0.19429328661257156,
@@ -49,7 +49,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/AI.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2023-12-31",
@@ -62,7 +62,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/AI.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2024-12-31",
@@ -75,7 +75,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/AI.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2025-12-31",
@@ -88,17 +88,17 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/AI.PA/",
-          "currency": null
+          "currency": "EUR"
         }
       ],
       "shares_outstanding": 636075321.0,
       "shares_source": "Yahoo Finance / sharesOutstanding, agrégé",
       "triage": {
         "status": "À analyser",
-        "priority": "B",
+        "priority": "C",
         "why": "Moat et avenir économique à examiner",
         "triggers": [
-          "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
+          "Aucun déclencheur quantitatif vérifié"
         ],
         "warnings": [
           "Filtre qualitatif à documenter"
@@ -113,21 +113,21 @@
       "model": "corporate",
       "currency": "EUR",
       "origin": "Portefeuille / watchlist",
-      "price": 117.5,
-      "price_asof": "2026-12-16",
+      "price": 118.0,
+      "price_asof": "2026-12-15",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/DG.PA/",
-      "market_cap": 65085333504.0,
-      "return_5d": -0.01094278634985757,
-      "return_1m": 0.02844638949671774,
-      "return_3m": 0.06046928487098002,
+      "market_cap": 64122941440.0,
+      "return_5d": -0.0033783912223301904,
+      "return_1m": 0.02386117136659438,
+      "return_3m": 0.045172705094712384,
       "financial_asof": "2025-12-31",
       "financial_currency": "EUR",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/DG.PA/",
       "fcf_latest": 8013000000.0,
       "fcf_previous": 7662000000.0,
-      "fcf_yield": 0.12311529446964482,
+      "fcf_yield": 0.12496307592966216,
       "fcfps_cagr_3y": 0.11067515719508414,
       "fcf_margin": 0.10584925101054134,
       "operating_margin": 0.1189400544239254,
@@ -145,7 +145,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/DG.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2023-12-31",
@@ -158,7 +158,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/DG.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2024-12-31",
@@ -171,7 +171,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/DG.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2025-12-31",
@@ -184,7 +184,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/DG.PA/",
-          "currency": null
+          "currency": "EUR"
         }
       ],
       "shares_outstanding": 549939470.0,
@@ -209,21 +209,21 @@
       "model": "corporate",
       "currency": "EUR",
       "origin": "Portefeuille / watchlist",
-      "price": 222.75,
-      "price_asof": "2026-12-16",
+      "price": 222.8000030517578,
+      "price_asof": "2026-12-15",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/SU.PA/",
-      "market_cap": 130278268928.0,
-      "return_5d": -0.031100452746004703,
-      "return_1m": -0.058537640516611256,
-      "return_3m": -0.22047244094488194,
+      "market_cap": 129925693440.0,
+      "return_5d": -0.01785321993736133,
+      "return_1m": -0.07762367941673087,
+      "return_3m": -0.2239637815562221,
       "financial_asof": "2025-12-31",
       "financial_currency": "EUR",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/SU.PA/",
       "fcf_latest": 4588000000.0,
       "fcf_previous": 4161000000.0,
-      "fcf_yield": 0.03521692480067891,
+      "fcf_yield": 0.035312491921536286,
       "fcfps_cagr_3y": 0.12247533914620279,
       "fcf_margin": 0.11426578999800757,
       "operating_margin": 0.17458657103008568,
@@ -241,7 +241,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/SU.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2023-12-31",
@@ -254,7 +254,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/SU.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2024-12-31",
@@ -267,7 +267,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/SU.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2025-12-31",
@@ -280,7 +280,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/SU.PA/",
-          "currency": null
+          "currency": "EUR"
         }
       ],
       "shares_outstanding": 587633141.0,
@@ -305,21 +305,21 @@
       "model": "corporate",
       "currency": "EUR",
       "origin": "Portefeuille / watchlist",
-      "price": 180.55999755859375,
-      "price_asof": "2026-12-16",
+      "price": 183.5800018310547,
+      "price_asof": "2026-12-15",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/SAP.DE/",
-      "market_cap": 210365267968.0,
-      "return_5d": -0.06552118612010893,
-      "return_1m": -0.10392060764965882,
-      "return_3m": -0.013979890928653038,
+      "market_cap": 206694907904.0,
+      "return_5d": -0.03854614285243929,
+      "return_1m": -0.1397375488206185,
+      "return_3m": -0.023510628558219726,
       "financial_asof": "2025-12-31",
       "financial_currency": "EUR",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/SAP.DE/",
       "fcf_latest": 8417000000.0,
       "fcf_previous": 4410000000.0,
-      "fcf_yield": 0.040011357774518,
+      "fcf_yield": 0.04072185466663406,
       "fcfps_cagr_3y": 0.2083541271347813,
       "fcf_margin": 0.22872282608695652,
       "operating_margin": 0.2614130434782609,
@@ -337,7 +337,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/SAP.DE/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2023-12-31",
@@ -350,7 +350,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/SAP.DE/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2024-12-31",
@@ -363,7 +363,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/SAP.DE/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2025-12-31",
@@ -376,7 +376,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/SAP.DE/",
-          "currency": null
+          "currency": "EUR"
         }
       ],
       "shares_outstanding": 1154204232.0,
@@ -386,7 +386,6 @@
         "priority": "B",
         "why": "Moat et avenir économique à examiner",
         "triggers": [
-          "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
           "Baisse ≥10 % sur un mois"
         ],
         "warnings": [
@@ -402,14 +401,14 @@
       "model": "utility",
       "currency": "EUR",
       "origin": "Portefeuille / watchlist",
-      "price": 36.25,
-      "price_asof": "2026-12-16",
+      "price": 36.380001068115234,
+      "price_asof": "2026-12-15",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/VIE.PA/",
-      "market_cap": 26703292416.0,
-      "return_5d": -0.004120920867881295,
-      "return_1m": 0.055005801981244495,
-      "return_3m": 0.14209200571531544,
+      "market_cap": 26388533248.0,
+      "return_5d": 0.003586236361799555,
+      "return_1m": 0.04450184196311335,
+      "return_3m": 0.13298039167234132,
       "financial_currency": "EUR",
       "financial_url": "https://finance.yahoo.com/quote/VIE.PA/",
       "shares_outstanding": 731998150.0,
@@ -437,21 +436,21 @@
       "model": "corporate",
       "currency": "EUR",
       "origin": "Portefeuille / watchlist",
-      "price": 130.35000610351562,
-      "price_asof": "2026-12-16",
+      "price": 130.64999389648438,
+      "price_asof": "2026-12-15",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/LR.PA/",
-      "market_cap": 34072571904.0,
-      "return_5d": -0.020661156077342646,
-      "return_1m": -0.02249718682180779,
-      "return_3m": -0.04013252449018734,
+      "market_cap": 33928417280.0,
+      "return_5d": -0.004950564662342116,
+      "return_1m": -0.03365386948566029,
+      "return_3m": -0.04145274415825162,
       "financial_asof": "2025-12-31",
       "financial_currency": "EUR",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/LR.PA/",
       "fcf_latest": 1328100000.0,
       "fcf_previous": 1283700000.0,
-      "fcf_yield": 0.038978566212786704,
+      "fcf_yield": 0.03914417784477331,
       "fcfps_cagr_3y": 0.0907379450233865,
       "fcf_margin": 0.14008607050186697,
       "operating_margin": 0.19075796890492164,
@@ -469,7 +468,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/LR.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2023-12-31",
@@ -482,7 +481,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/LR.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2024-12-31",
@@ -495,7 +494,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/LR.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2025-12-31",
@@ -508,7 +507,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/LR.PA/",
-          "currency": null
+          "currency": "EUR"
         }
       ],
       "shares_outstanding": 262096701.0,
@@ -533,21 +532,21 @@
       "model": "corporate",
       "currency": "EUR",
       "origin": "Portefeuille / watchlist",
-      "price": 159.5,
-      "price_asof": "2026-12-16",
+      "price": 165.5500030517578,
+      "price_asof": "2026-12-15",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/EL.PA/",
-      "market_cap": 75334623232.0,
-      "return_5d": -0.08016144397780278,
-      "return_1m": -0.10794184967754716,
-      "return_3m": 0.14748201438848918,
+      "market_cap": 73524019200.0,
+      "return_5d": -0.02846238860591077,
+      "return_1m": -0.10271001055957829,
+      "return_3m": 0.17037827234689895,
       "financial_asof": "2025-12-31",
       "financial_currency": "EUR",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/EL.PA/",
       "fcf_latest": 3766000000.0,
       "fcf_previous": 3352000000.0,
-      "fcf_yield": 0.049990294481227465,
+      "fcf_yield": 0.05122135651691903,
       "fcfps_cagr_3y": 0.03998971711008026,
       "fcf_margin": 0.13218209259064265,
       "operating_margin": 0.1185286581727563,
@@ -565,7 +564,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/EL.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2023-12-31",
@@ -578,7 +577,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/EL.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2024-12-31",
@@ -591,7 +590,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/EL.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2025-12-31",
@@ -604,7 +603,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/EL.PA/",
-          "currency": null
+          "currency": "EUR"
         }
       ],
       "shares_outstanding": 458379185.0,
@@ -614,7 +613,6 @@
         "priority": "B",
         "why": "Moat et avenir économique à examiner",
         "triggers": [
-          "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
           "Baisse ≥10 % sur un mois"
         ],
         "warnings": [
@@ -630,21 +628,21 @@
       "model": "corporate",
       "currency": "EUR",
       "origin": "Portefeuille / watchlist",
-      "price": 456.45001220703125,
-      "price_asof": "2026-12-16",
+      "price": 461.1499938964844,
+      "price_asof": "2026-12-15",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/OR.PA/",
-      "market_cap": 245484879872.0,
-      "return_5d": -0.017224673893288522,
-      "return_1m": 0.02262799588978437,
-      "return_3m": 0.2138014280652658,
+      "market_cap": 242311659520.0,
+      "return_5d": -0.007959583001935666,
+      "return_1m": 0.024436299342768697,
+      "return_3m": 0.21323332410285678,
       "financial_asof": "2025-12-31",
       "financial_currency": "EUR",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/OR.PA/",
       "fcf_latest": 7161600000.0,
       "fcf_previous": 6644300000.0,
-      "fcf_yield": 0.029173283518456126,
+      "fcf_yield": 0.0295553256256284,
       "fcfps_cagr_3y": 0.1337320212234705,
       "fcf_margin": 0.16257150640152546,
       "operating_margin": 0.20185008626169074,
@@ -662,7 +660,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/OR.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2023-12-31",
@@ -675,7 +673,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/OR.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2024-12-31",
@@ -688,7 +686,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/OR.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2025-12-31",
@@ -701,7 +699,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/OR.PA/",
-          "currency": null
+          "currency": "EUR"
         }
       ],
       "shares_outstanding": 533314966.0,
@@ -726,21 +724,21 @@
       "model": "corporate",
       "currency": "EUR",
       "origin": "Portefeuille / watchlist",
-      "price": 364.0,
-      "price_asof": "2026-12-16",
+      "price": 370.3999938964844,
+      "price_asof": "2026-12-15",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/MC.PA/",
-      "market_cap": 180919877632.0,
-      "return_5d": -0.08045978429311118,
-      "return_1m": -0.07379134860050895,
-      "return_3m": -0.09632569257403056,
+      "market_cap": 175498412032.0,
+      "return_5d": -0.06239715139392066,
+      "return_1m": -0.0831683319393951,
+      "return_3m": -0.10162501852297878,
       "financial_asof": "2025-12-31",
       "financial_currency": "EUR",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/MC.PA/",
       "fcf_latest": 14205000000.0,
       "fcf_previous": 13373000000.0,
-      "fcf_yield": 0.07851541901268402,
+      "fcf_yield": 0.080940903313757,
       "fcfps_cagr_3y": 0.03970281234610451,
       "fcf_margin": 0.17578922618090018,
       "operating_margin": 0.21864442436917594,
@@ -758,7 +756,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/MC.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2023-12-31",
@@ -771,7 +769,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/MC.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2024-12-31",
@@ -784,7 +782,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/MC.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2025-12-31",
@@ -797,7 +795,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/MC.PA/",
-          "currency": null
+          "currency": "EUR"
         }
       ],
       "shares_outstanding": 490630174.0,
@@ -823,21 +821,21 @@
       "model": "corporate",
       "currency": "EUR",
       "origin": "Portefeuille / watchlist",
-      "price": 1170.5,
-      "price_asof": "2026-12-16",
+      "price": 1198.0,
+      "price_asof": "2026-12-15",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/RMS.PA/",
-      "market_cap": 124860874752.0,
-      "return_5d": -0.0613472333600642,
-      "return_1m": -0.08590394377196409,
-      "return_3m": -0.12091625985730381,
+      "market_cap": 121573687296.0,
+      "return_5d": -0.0469371519490851,
+      "return_1m": -0.11226380140792891,
+      "return_3m": -0.1287272727272727,
       "financial_asof": "2025-12-31",
       "financial_currency": "EUR",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/RMS.PA/",
       "fcf_latest": 4213000000.0,
       "fcf_previous": 4072000000.0,
-      "fcf_yield": 0.03374155441700938,
+      "fcf_yield": 0.03465388024089827,
       "fcfps_cagr_3y": 0.04710440289818707,
       "fcf_margin": 0.26329604399725015,
       "operating_margin": 0.4184113492906693,
@@ -855,7 +853,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/RMS.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2023-12-31",
@@ -868,7 +866,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/RMS.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2024-12-31",
@@ -881,7 +879,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/RMS.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2025-12-31",
@@ -894,7 +892,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/RMS.PA/",
-          "currency": null
+          "currency": "EUR"
         }
       ],
       "shares_outstanding": 104355094.0,
@@ -904,7 +902,7 @@
         "priority": "B",
         "why": "Moat et avenir économique à examiner",
         "triggers": [
-          "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
+          "Baisse ≥10 % sur un mois"
         ],
         "warnings": [
           "Filtre qualitatif à documenter"
@@ -919,14 +917,14 @@
       "model": "corporate",
       "currency": "EUR",
       "origin": "Portefeuille / watchlist",
-      "price": 100.8499984741211,
-      "price_asof": "2026-12-16",
+      "price": 104.44999694824219,
+      "price_asof": "2026-12-15",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/PUB.PA/",
       "market_cap": 26657724416.0,
-      "return_5d": -0.0739210554542078,
-      "return_1m": -0.006893200951258893,
-      "return_3m": 0.03414686162513769,
+      "return_5d": -0.02519836247491436,
+      "return_1m": -0.00047849810294553485,
+      "return_3m": 0.07106235176094522,
       "financial_asof": "2025-12-31",
       "financial_currency": "EUR",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
@@ -951,7 +949,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/PUB.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2023-12-31",
@@ -964,7 +962,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/PUB.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2024-12-31",
@@ -977,7 +975,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/PUB.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2025-12-31",
@@ -990,7 +988,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/PUB.PA/",
-          "currency": null
+          "currency": "EUR"
         }
       ],
       "shares_outstanding": 249721079.0,
@@ -1000,7 +998,6 @@
         "priority": "B",
         "why": "Moat et avenir économique à examiner",
         "triggers": [
-          "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
           "FCF yield historique ≥6 % (non normalisé)"
         ],
         "warnings": [
@@ -1042,14 +1039,14 @@
       "model": "bank",
       "currency": "EUR",
       "origin": "Portefeuille / watchlist",
-      "price": 89.88999938964844,
-      "price_asof": "2026-12-16",
+      "price": 90.13999938964844,
+      "price_asof": "2026-12-15",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/BNP.PA/",
-      "market_cap": 98968805376.0,
-      "return_5d": -0.051693232182216886,
-      "return_1m": -0.04188872647579622,
-      "return_3m": -0.10770298495334019,
+      "market_cap": 97916633088.0,
+      "return_5d": -0.03983806959084002,
+      "return_1m": -0.055532302139364,
+      "return_3m": -0.1314318707851969,
       "financial_currency": "EUR",
       "financial_url": "https://finance.yahoo.com/quote/BNP.PA/",
       "financial_note": "Ratios FCF génériques inadaptés; méthode sectorielle requise.",
@@ -1057,10 +1054,10 @@
       "shares_source": "Yahoo Finance / sharesOutstanding, agrégé",
       "triage": {
         "status": "Analyse sectorielle",
-        "priority": "B",
+        "priority": "C",
         "why": "Étude économique spécifique requise",
         "triggers": [
-          "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
+          "Aucun déclencheur quantitatif vérifié"
         ],
         "warnings": [
           "Comptes non sourcés",
@@ -1076,14 +1073,14 @@
       "model": "bank",
       "currency": "EUR",
       "origin": "Portefeuille / watchlist",
-      "price": 64.4800033569336,
-      "price_asof": "2026-12-16",
+      "price": 64.29000091552734,
+      "price_asof": "2026-12-15",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/GLE.PA/",
-      "market_cap": 46167879680.0,
-      "return_5d": -0.05937271354679907,
-      "return_1m": -0.019166330206565774,
-      "return_3m": -0.11172328681774246,
+      "market_cap": 45637545984.0,
+      "return_5d": -0.05302693336995379,
+      "return_1m": -0.03540886055996895,
+      "return_3m": -0.13309064535045212,
       "financial_currency": "EUR",
       "financial_url": "https://finance.yahoo.com/quote/GLE.PA/",
       "financial_note": "Ratios FCF génériques inadaptés; méthode sectorielle requise.",
@@ -1110,14 +1107,14 @@
       "model": "insurance",
       "currency": "EUR",
       "origin": "Portefeuille / watchlist",
-      "price": 45.9900016784668,
-      "price_asof": "2026-12-16",
+      "price": 46.0099983215332,
+      "price_asof": "2026-12-15",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/CS.PA/",
-      "market_cap": 96467812352.0,
-      "return_5d": -0.03260410616766085,
-      "return_1m": -0.0026024491497800284,
-      "return_3m": 0.028169062131125466,
+      "market_cap": 96636018688.0,
+      "return_5d": -0.032793806670146974,
+      "return_1m": -0.016249778250842617,
+      "return_3m": 0.021082932074771188,
       "financial_currency": "EUR",
       "financial_url": "https://finance.yahoo.com/quote/CS.PA/",
       "financial_note": "Ratios FCF génériques inadaptés; méthode sectorielle requise.",
@@ -1144,21 +1141,21 @@
       "model": "utility",
       "currency": "EUR",
       "origin": "Portefeuille / watchlist",
-      "price": 25.920000076293945,
-      "price_asof": "2026-12-16",
+      "price": 26.219999313354492,
+      "price_asof": "2026-12-15",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/ENGI.PA/",
-      "market_cap": 66767179776.0,
-      "return_5d": -0.011818508248283122,
-      "return_1m": 0.04769605158013501,
-      "return_3m": 0.07865165774626015,
+      "market_cap": 65598496768.0,
+      "return_5d": 0.0011454287394101481,
+      "return_1m": 0.0458715449752356,
+      "return_3m": 0.08123708508678318,
       "financial_asof": "2025-12-31",
       "financial_currency": "EUR",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/ENGI.PA/",
       "fcf_latest": -8743000000.0,
       "fcf_previous": 3759000000.0,
-      "fcf_yield": -0.13094757078750752,
+      "fcf_yield": -0.1332804931631448,
       "fcf_margin": -0.12152507505837874,
       "operating_margin": 0.12587568108528857,
       "revenue_latest": 71944000000.0,
@@ -1175,7 +1172,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/ENGI.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2023-12-31",
@@ -1188,7 +1185,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/ENGI.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2024-12-31",
@@ -1201,7 +1198,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/ENGI.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2025-12-31",
@@ -1214,7 +1211,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/ENGI.PA/",
-          "currency": null
+          "currency": "EUR"
         }
       ],
       "shares_outstanding": 2540607984.0,
@@ -1239,21 +1236,21 @@
       "model": "corporate",
       "currency": "EUR",
       "origin": "Portefeuille / watchlist",
-      "price": 98.36000061035156,
-      "price_asof": "2026-12-16",
+      "price": 98.72000122070312,
+      "price_asof": "2026-12-15",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/SAN.PA/",
-      "market_cap": 118301212672.0,
-      "return_5d": -0.0053594780318337865,
-      "return_1m": 0.13632166571828064,
-      "return_3m": 0.3282916483015146,
+      "market_cap": 117172477952.0,
+      "return_5d": -0.0011130285167818554,
+      "return_1m": 0.11775364087199347,
+      "return_3m": 0.3117193518279069,
       "financial_asof": "2025-12-31",
       "financial_currency": "EUR",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/SAN.PA/",
       "fcf_latest": 7212000000.0,
       "fcf_previous": 5886000000.0,
-      "fcf_yield": 0.06096302681187109,
+      "fcf_yield": 0.06155029001737434,
       "fcfps_cagr_3y": -0.04231415155147111,
       "fcf_margin": 0.1653142621372576,
       "operating_margin": 0.21998349608031909,
@@ -1271,7 +1268,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/SAN.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2023-12-31",
@@ -1284,7 +1281,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/SAN.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2024-12-31",
@@ -1297,7 +1294,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/SAN.PA/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2025-12-31",
@@ -1310,7 +1307,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/SAN.PA/",
-          "currency": null
+          "currency": "EUR"
         }
       ],
       "shares_outstanding": 1200783761.0,
@@ -1335,14 +1332,14 @@
       "model": "corporate",
       "currency": "EUR",
       "origin": "Univers initial",
-      "price": 1221.4000244140625,
-      "price_asof": "2026-12-16",
+      "price": 1197.4000244140625,
+      "price_asof": "2026-12-15",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/ASML.AS/",
-      "market_cap": 461576273920.0,
-      "return_5d": 0.017833353678385455,
-      "return_1m": -0.012451506958343073,
-      "return_3m": -0.15532501769428597,
+      "market_cap": 472522129408.0,
+      "return_5d": -0.020932114134045388,
+      "return_1m": -0.08357565682863644,
+      "return_3m": -0.15557120986314354,
       "financial_currency": "EUR",
       "financial_url": "https://finance.yahoo.com/quote/ASML.AS/",
       "shares_outstanding": 385417742.0,
@@ -1370,21 +1367,21 @@
       "model": "corporate",
       "currency": "EUR",
       "origin": "Univers initial",
-      "price": 795.7000122070312,
-      "price_asof": "2026-12-16",
+      "price": 801.4000244140625,
+      "price_asof": "2026-12-15",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/ADYEN.AS/",
-      "market_cap": 25010276352.0,
-      "return_5d": -0.05711578482356072,
-      "return_1m": -0.05013727991879269,
-      "return_3m": -0.09486971413384304,
+      "market_cap": 25057626112.0,
+      "return_5d": -0.06126272349201445,
+      "return_1m": -0.07576975322537483,
+      "return_3m": -0.12252268134736066,
       "financial_asof": "2025-12-31",
       "financial_currency": "EUR",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/ADYEN.AS/",
       "fcf_latest": 904629000.0,
       "fcf_previous": 1603527000.0,
-      "fcf_yield": 0.036170292053876466,
+      "fcf_yield": 0.03610194341461487,
       "fcfps_cagr_3y": -0.226755512585746,
       "fcf_margin": 0.34176962684985474,
       "operating_margin": 0.4141706307423372,
@@ -1402,7 +1399,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/ADYEN.AS/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2023-12-31",
@@ -1415,7 +1412,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/ADYEN.AS/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2024-12-31",
@@ -1428,7 +1425,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/ADYEN.AS/",
-          "currency": null
+          "currency": "EUR"
         },
         {
           "year_end": "2025-12-31",
@@ -1441,7 +1438,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/ADYEN.AS/",
-          "currency": null
+          "currency": "EUR"
         }
       ],
       "shares_outstanding": 31566677.0,
@@ -1466,21 +1463,21 @@
       "model": "corporate",
       "currency": "CHF",
       "origin": "Univers initial",
-      "price": 86.91000366210938,
-      "price_asof": "2026-12-16",
+      "price": 87.69000244140625,
+      "price_asof": "2026-12-15",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/NESN.SW/",
-      "market_cap": 225455079424.0,
-      "return_5d": 0.0005756740894133916,
-      "return_1m": 0.0020754098721176284,
-      "return_3m": 0.13950449045955526,
+      "market_cap": 222085464064.0,
+      "return_5d": 0.0010274425668139742,
+      "return_1m": -0.004879712798153135,
+      "return_3m": 0.11949445157092664,
       "financial_asof": "2025-12-31",
       "financial_currency": "CHF",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/NESN.SW/",
       "fcf_latest": 10993000000.0,
       "fcf_previous": 10712000000.0,
-      "fcf_yield": 0.04875915871172774,
+      "fcf_yield": 0.04949896224109501,
       "fcfps_cagr_3y": 0.20869208201581269,
       "fcf_margin": 0.12230071758357902,
       "operating_margin": 0.15554319408132614,
@@ -1498,7 +1495,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/NESN.SW/",
-          "currency": null
+          "currency": "CHF"
         },
         {
           "year_end": "2023-12-31",
@@ -1511,7 +1508,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/NESN.SW/",
-          "currency": null
+          "currency": "CHF"
         },
         {
           "year_end": "2024-12-31",
@@ -1524,7 +1521,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/NESN.SW/",
-          "currency": null
+          "currency": "CHF"
         },
         {
           "year_end": "2025-12-31",
@@ -1537,7 +1534,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/NESN.SW/",
-          "currency": null
+          "currency": "CHF"
         }
       ],
       "shares_outstanding": 2572220000.0,
@@ -1588,21 +1585,21 @@
       "model": "corporate",
       "currency": "DKK",
       "origin": "Univers initial",
-      "price": 279.45001220703125,
-      "price_asof": "2026-12-16",
+      "price": 274.3500061035156,
+      "price_asof": "2026-12-15",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/NOVO-B.CO/",
-      "market_cap": 1208248827904.0,
-      "return_5d": -0.019989415435591185,
-      "return_1m": 0.014337612366719599,
-      "return_3m": -0.00745862431889599,
+      "market_cap": 1224019279872.0,
+      "return_5d": -0.02643712566420131,
+      "return_1m": -0.03821207325673748,
+      "return_3m": -0.017898693004313793,
       "financial_asof": "2025-12-31",
       "financial_currency": "DKK",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/NOVO-B.CO/",
       "fcf_latest": 28989000000.0,
       "fcf_previous": 69659000000.0,
-      "fcf_yield": 0.023992574485082213,
+      "fcf_yield": 0.023683450478844976,
       "fcfps_cagr_3y": -0.2269744104700966,
       "fcf_margin": 0.039742371710242204,
       "operating_margin": 0.1750123042459588,
@@ -1620,7 +1617,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/NOVO-B.CO/",
-          "currency": null
+          "currency": "DKK"
         },
         {
           "year_end": "2023-12-31",
@@ -1633,7 +1630,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/NOVO-B.CO/",
-          "currency": null
+          "currency": "DKK"
         },
         {
           "year_end": "2024-12-31",
@@ -1646,7 +1643,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/NOVO-B.CO/",
-          "currency": null
+          "currency": "DKK"
         },
         {
           "year_end": "2025-12-31",
@@ -1659,10 +1656,10 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/NOVO-B.CO/",
-          "currency": null
+          "currency": "DKK"
         }
       ],
-      "shares_outstanding": 3329169869.0,
+      "shares_outstanding": 3328074869.0,
       "shares_source": "Yahoo Finance / sharesOutstanding, agrégé",
       "triage": {
         "status": "À analyser",
@@ -1684,21 +1681,21 @@
       "model": "corporate",
       "currency": "USD",
       "origin": "Univers initial",
-      "price": 428.19000244140625,
-      "price_asof": "2026-12-14",
+      "price": 422.2900085449219,
+      "price_asof": "2026-12-16",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/MSFT/",
-      "market_cap": 3183461007360.0,
-      "return_5d": -0.06624943715809395,
-      "return_1m": -0.18128106607761707,
-      "return_3m": -0.13865866059065313,
+      "market_cap": 3136007700480.0,
+      "return_5d": -0.07774794156812714,
+      "return_1m": -0.1847525695354687,
+      "return_3m": -0.15160219277765574,
       "financial_asof": "2026-06-30",
       "financial_currency": "USD",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/MSFT/",
       "fcf_latest": 66987000000.0,
       "fcf_previous": 71611000000.0,
-      "fcf_yield": 0.021042192709484885,
+      "fcf_yield": 0.021360598059037582,
       "fcfps_cagr_3y": 0.04131772657557686,
       "fcf_margin": 0.20186596512164032,
       "operating_margin": 0.4678081840892722,
@@ -1716,7 +1713,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/MSFT/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2024-06-30",
@@ -1729,7 +1726,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/MSFT/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2025-06-30",
@@ -1742,7 +1739,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/MSFT/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2026-06-30",
@@ -1755,7 +1752,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/MSFT/",
-          "currency": null
+          "currency": "USD"
         }
       ],
       "shares_outstanding": 7426194552.0,
@@ -1781,21 +1778,21 @@
       "model": "corporate",
       "currency": "USD",
       "origin": "Univers initial",
-      "price": 266.5899963378906,
-      "price_asof": "2026-12-14",
+      "price": 266.0,
+      "price_asof": "2026-12-16",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/GOOGL/",
-      "market_cap": 3264548700160.0,
-      "return_5d": -0.07353606833052784,
-      "return_1m": -0.10749921177400201,
-      "return_3m": -0.22723059931592438,
+      "market_cap": 3270203932672.0,
+      "return_5d": -0.05854041213526806,
+      "return_1m": -0.06245594651227604,
+      "return_3m": -0.2341576878371372,
       "financial_asof": "2025-12-31",
       "financial_currency": "USD",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/GOOGL/",
       "fcf_latest": 73266000000.0,
       "fcf_previous": 72764000000.0,
-      "fcf_yield": 0.022442918372272753,
+      "fcf_yield": 0.022404107361015932,
       "fcfps_cagr_3y": 0.09517306331192632,
       "fcf_margin": 0.18187550268595656,
       "operating_margin": 0.32032638592380025,
@@ -1813,7 +1810,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/GOOGL/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2023-12-31",
@@ -1826,7 +1823,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/GOOGL/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2024-12-31",
@@ -1839,7 +1836,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/GOOGL/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2025-12-31",
@@ -1852,7 +1849,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/GOOGL/",
-          "currency": null
+          "currency": "USD"
         }
       ],
       "shares_outstanding": 5888000000.0,
@@ -1862,8 +1859,7 @@
         "priority": "B",
         "why": "Moat et avenir économique à examiner",
         "triggers": [
-          "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
-          "Baisse ≥10 % sur un mois"
+          "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
         ],
         "warnings": [
           "Filtre qualitatif à documenter"
@@ -1878,21 +1874,21 @@
       "model": "corporate",
       "currency": "USD",
       "origin": "Univers initial",
-      "price": 253.27999877929688,
-      "price_asof": "2026-12-14",
+      "price": 250.2899932861328,
+      "price_asof": "2026-12-16",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/AMZN/",
-      "market_cap": 2755349708800.0,
-      "return_5d": -0.007756780420545062,
-      "return_1m": -0.05294646848955109,
-      "return_3m": 0.01956364481995676,
+      "market_cap": 2706420269056.0,
+      "return_5d": -0.028188681230580714,
+      "return_1m": -0.0289428000538009,
+      "return_3m": -0.0035829815937176157,
       "financial_asof": "2025-12-31",
       "financial_currency": "USD",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/AMZN/",
       "fcf_latest": 7695000000.0,
       "fcf_previous": 32878000000.0,
-      "fcf_yield": 0.0027927489477737833,
+      "fcf_yield": 0.0028432391258597905,
       "fcf_margin": 0.010733355278941701,
       "operating_margin": 0.11155296795755199,
       "revenue_latest": 716924000000.0,
@@ -1909,7 +1905,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/AMZN/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2023-12-31",
@@ -1922,7 +1918,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/AMZN/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2024-12-31",
@@ -1935,7 +1931,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/AMZN/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2025-12-31",
@@ -1948,7 +1944,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/AMZN/",
-          "currency": null
+          "currency": "USD"
         }
       ],
       "shares_outstanding": 10813138306.0,
@@ -1973,21 +1969,21 @@
       "model": "corporate",
       "currency": "USD",
       "origin": "Univers initial",
-      "price": 428.69000244140625,
-      "price_asof": "2026-12-14",
+      "price": 418.9599914550781,
+      "price_asof": "2026-12-16",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/V/",
-      "market_cap": 786650300416.0,
-      "return_5d": -0.011232574833035303,
-      "return_1m": 0.019937676789723024,
-      "return_3m": 0.1412864278102708,
+      "market_cap": 781066764288.0,
+      "return_5d": -0.04721188417173039,
+      "return_1m": -0.017586643882841257,
+      "return_3m": 0.13253858770588622,
       "financial_asof": "2026-09-30",
       "financial_currency": "USD",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/V/",
       "fcf_latest": 22057000000.0,
       "fcf_previous": 21577000000.0,
-      "fcf_yield": 0.02803914266394574,
+      "fcf_yield": 0.028239583360209396,
       "fcfps_cagr_3y": 0.10063217838621985,
       "fcf_margin": 0.3767657960815127,
       "operating_margin": 0.5102915805476317,
@@ -2005,7 +2001,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/V/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2024-09-30",
@@ -2018,7 +2014,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/V/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2025-09-30",
@@ -2031,7 +2027,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/V/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2026-09-30",
@@ -2044,7 +2040,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/V/",
-          "currency": null
+          "currency": "USD"
         }
       ],
       "shares_outstanding": 1722972355.0,
@@ -2069,21 +2065,21 @@
       "model": "corporate",
       "currency": "USD",
       "origin": "Univers initial",
-      "price": 656.6500244140625,
-      "price_asof": "2026-12-14",
+      "price": 642.6400146484375,
+      "price_asof": "2026-12-16",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/MA/",
-      "market_cap": 563224117248.0,
-      "return_5d": -0.026536155515282656,
-      "return_1m": 0.00620602050205199,
-      "return_3m": 0.14544630286263782,
+      "market_cap": 559852617728.0,
+      "return_5d": -0.050332491420398195,
+      "return_1m": -0.028819281393635543,
+      "return_3m": 0.13594830897235055,
       "financial_asof": "2025-12-31",
       "financial_currency": "USD",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/MA/",
       "fcf_latest": 16433000000.0,
       "fcf_previous": 13586000000.0,
-      "fcf_yield": 0.029176662534079995,
+      "fcf_yield": 0.02935236789047907,
       "fcfps_cagr_3y": 0.2036654811654206,
       "fcf_margin": 0.5011436064773871,
       "operating_margin": 0.5951023146595102,
@@ -2101,7 +2097,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/MA/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2023-12-31",
@@ -2114,7 +2110,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/MA/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2024-12-31",
@@ -2127,7 +2123,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/MA/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2025-12-31",
@@ -2140,17 +2136,17 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/MA/",
-          "currency": null
+          "currency": "USD"
         }
       ],
       "shares_outstanding": 864657109.0,
       "shares_source": "Yahoo Finance / sharesOutstanding, agrégé",
       "triage": {
         "status": "À analyser",
-        "priority": "C",
+        "priority": "B",
         "why": "Moat et avenir économique à examiner",
         "triggers": [
-          "Aucun déclencheur quantitatif vérifié"
+          "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
         ],
         "warnings": [
           "Filtre qualitatif à documenter"
@@ -2165,21 +2161,21 @@
       "model": "corporate",
       "currency": "USD",
       "origin": "Univers initial",
-      "price": 446.6600036621094,
-      "price_asof": "2026-12-14",
+      "price": 448.2200012207031,
+      "price_asof": "2026-12-16",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/SPGI/",
-      "market_cap": 128131448832.0,
-      "return_5d": -0.06031595674597201,
-      "return_1m": -0.04663722364106204,
-      "return_3m": 0.0827596614895334,
+      "market_cap": 129938980864.0,
+      "return_5d": -0.056319346340296894,
+      "return_1m": -0.049555748210662,
+      "return_3m": 0.10915349154455156,
       "financial_asof": "2025-12-31",
       "financial_currency": "USD",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/SPGI/",
       "fcf_latest": 5456000000.0,
       "fcf_previous": 5565000000.0,
-      "fcf_yield": 0.042581271418804086,
+      "fcf_yield": 0.041988939452361075,
       "fcfps_cagr_3y": 0.31330349577302874,
       "fcf_margin": 0.3557642149191445,
       "operating_margin": 0.4027777777777778,
@@ -2197,7 +2193,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/SPGI/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2023-12-31",
@@ -2210,7 +2206,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/SPGI/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2024-12-31",
@@ -2223,7 +2219,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/SPGI/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2025-12-31",
@@ -2236,7 +2232,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/SPGI/",
-          "currency": null
+          "currency": "USD"
         }
       ],
       "shares_outstanding": 289900000.0,
@@ -2261,14 +2257,14 @@
       "model": "holding",
       "currency": "USD",
       "origin": "Univers initial",
-      "price": 561.3800048828125,
-      "price_asof": "2026-12-14",
+      "price": 558.1699829101562,
+      "price_asof": "2026-12-16",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/BRK-B/",
-      "market_cap": 1176452595712.0,
-      "return_5d": -0.025855527966572422,
-      "return_1m": -0.048234256281836085,
-      "return_3m": 0.08634568131041087,
+      "market_cap": 1185842855936.0,
+      "return_5d": -0.02330750765863121,
+      "return_1m": -0.0584970803810958,
+      "return_3m": 0.09617040363151985,
       "financial_currency": "USD",
       "financial_url": "https://finance.yahoo.com/quote/BRK-B/",
       "financial_note": "Ratios FCF génériques inadaptés; méthode sectorielle requise.",
@@ -2295,21 +2291,21 @@
       "model": "corporate",
       "currency": "USD",
       "origin": "Univers initial",
-      "price": 1036.56005859375,
-      "price_asof": "2026-12-14",
+      "price": 1013.510009765625,
+      "price_asof": "2026-12-16",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/COST/",
-      "market_cap": 454279135232.0,
-      "return_5d": -0.05486302275541233,
-      "return_1m": -0.05095165246065214,
-      "return_3m": 0.15000841700796297,
+      "market_cap": 449796734976.0,
+      "return_5d": -0.06264970195086705,
+      "return_1m": -0.08999405727332965,
+      "return_3m": 0.1337688835474773,
       "financial_asof": "2026-08-31",
       "financial_currency": "USD",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/COST/",
       "fcf_latest": 9382000000.0,
       "fcf_previous": 7837000000.0,
-      "fcf_yield": 0.020652500351372335,
+      "fcf_yield": 0.020858310588894334,
       "fcf_margin": 0.03094796703985433,
       "operating_margin": 0.03854476602650798,
       "revenue_latest": 303154000000.0,
@@ -2326,7 +2322,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/COST/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2024-08-31",
@@ -2339,7 +2335,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/COST/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2025-08-31",
@@ -2352,7 +2348,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/COST/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2026-08-31",
@@ -2365,7 +2361,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/COST/",
-          "currency": null
+          "currency": "USD"
         }
       ],
       "shares_outstanding": 443801000.0,
@@ -2390,21 +2386,21 @@
       "model": "corporate",
       "currency": "USD",
       "origin": "Univers initial",
-      "price": 204.92999267578125,
-      "price_asof": "2026-12-14",
+      "price": 201.27999877929688,
+      "price_asof": "2026-12-16",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/ADBE/",
-      "market_cap": 77302898688.0,
-      "return_5d": -0.046438094161587395,
-      "return_1m": -0.1408988075640456,
-      "return_3m": -0.20495815909489146,
+      "market_cap": 78338179072.0,
+      "return_5d": -0.03277273966453542,
+      "return_1m": -0.1817886228483867,
+      "return_3m": -0.20338781716097143,
       "financial_asof": "2025-11-30",
       "financial_currency": "USD",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/ADBE/",
       "fcf_latest": 9852000000.0,
       "fcf_previous": 7873000000.0,
-      "fcf_yield": 0.12744670856087006,
+      "fcf_yield": 0.12576243303977114,
       "fcfps_cagr_3y": 0.13682636583794383,
       "fcf_margin": 0.41448946106272877,
       "operating_margin": 0.36627540073204595,
@@ -2422,7 +2418,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/ADBE/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2023-11-30",
@@ -2435,7 +2431,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/ADBE/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2024-11-30",
@@ -2448,7 +2444,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/ADBE/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2025-11-30",
@@ -2461,7 +2457,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/ADBE/",
-          "currency": null
+          "currency": "USD"
         }
       ],
       "shares_outstanding": 389200000.0,
@@ -2487,21 +2483,21 @@
       "model": "corporate",
       "currency": "USD",
       "origin": "Univers initial",
-      "price": 223.58999633789062,
-      "price_asof": "2026-12-14",
+      "price": 231.24000549316406,
+      "price_asof": "2026-12-16",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/DHR/",
-      "market_cap": 155825045504.0,
-      "return_5d": -0.041620259695037465,
-      "return_1m": -0.03691422807130773,
-      "return_3m": 0.06796902792345261,
+      "market_cap": 162684469248.0,
+      "return_5d": 0.0025580386398991184,
+      "return_1m": 0.005784880213430599,
+      "return_3m": 0.08818826114430145,
       "financial_asof": "2025-12-31",
       "financial_currency": "USD",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/DHR/",
       "fcf_latest": 5260000000.0,
       "fcf_previous": 5296000000.0,
-      "fcf_yield": 0.033755805961660876,
+      "fcf_yield": 0.03233252703416657,
       "fcfps_cagr_3y": -0.09892761342501322,
       "fcf_margin": 0.2140996418104852,
       "operating_margin": 0.19089873005535657,
@@ -2519,7 +2515,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/DHR/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2023-12-31",
@@ -2532,7 +2528,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/DHR/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2024-12-31",
@@ -2545,7 +2541,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/DHR/",
-          "currency": null
+          "currency": "USD"
         },
         {
           "year_end": "2025-12-31",
@@ -2558,7 +2554,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/DHR/",
-          "currency": null
+          "currency": "USD"
         }
       ],
       "shares_outstanding": 703530815.0,
@@ -2583,14 +2579,14 @@
       "model": "corporate",
       "currency": "USD",
       "origin": "Univers initial",
-      "price": 323.20001220703125,
-      "price_asof": "2026-12-14",
+      "price": 333.3999938964844,
+      "price_asof": "2026-12-16",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/TSM/",
-      "market_cap": 1654770106368.0,
-      "return_5d": -0.05164312270054783,
-      "return_1m": -0.20293960395860766,
-      "return_3m": -0.21885193424282479,
+      "market_cap": 1729170112512.0,
+      "return_5d": -0.02351872697640267,
+      "return_1m": -0.10724331771702866,
+      "return_3m": -0.22511972684122572,
       "financial_asof": "2025-12-31",
       "financial_currency": "TWD",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
@@ -2613,7 +2609,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/TSM/",
-          "currency": null
+          "currency": "TWD"
         },
         {
           "year_end": "2023-12-31",
@@ -2626,7 +2622,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/TSM/",
-          "currency": null
+          "currency": "TWD"
         },
         {
           "year_end": "2024-12-31",
@@ -2639,7 +2635,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/TSM/",
-          "currency": null
+          "currency": "TWD"
         },
         {
           "year_end": "2025-12-31",
@@ -2652,7 +2648,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/TSM/",
-          "currency": null
+          "currency": "TWD"
         }
       ],
       "shares_outstanding": 5186472994.0,
@@ -2662,7 +2658,6 @@
         "priority": "B",
         "why": "Moat et avenir économique à examiner",
         "triggers": [
-          "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
           "Baisse ≥10 % sur un mois"
         ],
         "warnings": [
@@ -2678,21 +2673,21 @@
       "model": "corporate",
       "currency": "KRW",
       "origin": "Univers initial",
-      "price": 174000.0,
-      "price_asof": "2026-12-16",
+      "price": 178200.0,
+      "price_asof": "2026-12-17",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/005930.KS/",
-      "market_cap": 1118097897422848.0,
-      "return_5d": -0.046052631578947345,
-      "return_1m": -0.08565423016290064,
-      "return_3m": -0.3012048192771084,
+      "market_cap": 1161076628520960.0,
+      "return_5d": -0.0465489566613162,
+      "return_1m": -0.0847457627118644,
+      "return_3m": -0.282897384305835,
       "financial_asof": "2025-12-31",
       "financial_currency": "KRW",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/005930.KS/",
       "fcf_latest": 33161999000000.0,
       "fcf_previous": 19240982000000.0,
-      "fcf_yield": 0.029659298238943584,
+      "fcf_yield": 0.02856142151637613,
       "fcfps_cagr_3y": 0.5481196642596249,
       "fcf_margin": 0.09940470244267655,
       "operating_margin": 0.1306962677624761,
@@ -2710,7 +2705,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/005930.KS/",
-          "currency": null
+          "currency": "KRW"
         },
         {
           "year_end": "2023-12-31",
@@ -2723,7 +2718,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/005930.KS/",
-          "currency": null
+          "currency": "KRW"
         },
         {
           "year_end": "2024-12-31",
@@ -2736,7 +2731,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/005930.KS/",
-          "currency": null
+          "currency": "KRW"
         },
         {
           "year_end": "2025-12-31",
@@ -2749,7 +2744,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/005930.KS/",
-          "currency": null
+          "currency": "KRW"
         }
       ],
       "shares_outstanding": 5709556199.0,
@@ -2774,21 +2769,21 @@
       "model": "corporate",
       "currency": "JPY",
       "origin": "Univers initial",
-      "price": 4020.0,
-      "price_asof": "2026-12-16",
+      "price": 4037.0,
+      "price_asof": "2026-12-17",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/6758.T/",
-      "market_cap": 24151978934272.0,
-      "return_5d": -0.042857142857142816,
-      "return_1m": -0.06944444444444442,
-      "return_3m": 0.10439560439560447,
+      "market_cap": 23488687505408.0,
+      "return_5d": -0.019669742593491968,
+      "return_1m": -0.054788105830016365,
+      "return_3m": 0.11150881057268713,
       "financial_asof": "2026-03-31",
       "financial_currency": "JPY",
       "financial_source": "Yahoo Finance via yfinance, comptes agrégés non vérifiés",
       "financial_url": "https://finance.yahoo.com/quote/6758.T/",
       "fcf_latest": 1487936000000.0,
       "fcf_previous": 1700690000000.0,
-      "fcf_yield": 0.061607208421691595,
+      "fcf_yield": 0.06334691964620925,
       "fcf_margin": 0.11922927140409724,
       "operating_margin": 0.12449818183566487,
       "revenue_latest": 12479620000000.0,
@@ -2805,7 +2800,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/6758.T/",
-          "currency": null
+          "currency": "JPY"
         },
         {
           "year_end": "2024-03-31",
@@ -2818,7 +2813,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/6758.T/",
-          "currency": null
+          "currency": "JPY"
         },
         {
           "year_end": "2025-03-31",
@@ -2831,7 +2826,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/6758.T/",
-          "currency": null
+          "currency": "JPY"
         },
         {
           "year_end": "2026-03-31",
@@ -2844,7 +2839,7 @@
           "source_type": "fact_provider_standardized",
           "source_name": "Yahoo Finance via yfinance",
           "source_url": "https://finance.yahoo.com/quote/6758.T/",
-          "currency": null
+          "currency": "JPY"
         }
       ],
       "shares_outstanding": 5818352087.0,
@@ -2869,14 +2864,14 @@
       "model": "holding",
       "currency": "JPY",
       "origin": "Univers initial",
-      "price": 3766.0,
-      "price_asof": "2026-12-16",
+      "price": 4086.0,
+      "price_asof": "2026-12-17",
       "market_source": "Yahoo Finance via yfinance",
       "market_url": "https://finance.yahoo.com/quote/9984.T/",
-      "market_cap": 20015965274112.0,
-      "return_5d": 0.14121212121212112,
-      "return_1m": 0.10245901639344268,
-      "return_3m": -0.4469897209985316,
+      "market_cap": 23287367204864.0,
+      "return_5d": 0.18160786581839217,
+      "return_1m": 0.24535202682109114,
+      "return_3m": -0.37522935779816513,
       "financial_currency": "JPY",
       "financial_url": "https://finance.yahoo.com/quote/9984.T/",
       "financial_note": "Ratios FCF génériques inadaptés; méthode sectorielle requise.",
@@ -2887,7 +2882,8 @@
         "priority": "B",
         "why": "Étude économique spécifique requise",
         "triggers": [
-          "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
+          "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
+          "Hausse ≥15 % sur un mois"
         ],
         "warnings": [
           "Comptes non sourcés",
