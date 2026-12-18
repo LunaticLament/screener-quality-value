@@ -1,29 +1,38 @@
 {
-  "generated_at": "2026-12-17T02:29:07+00:00",
+  "generated_at": "2026-12-18T01:30:44+00:00",
   "universe_count": 36,
   "updated_price_count": 34,
   "failed_price_count": 2,
   "signals": [
     {
+      "ticker": "AI.PA",
+      "triggers": [
+        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
+      ],
+      "date": "2026-12-16"
+    },
+    {
       "ticker": "DG.PA",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-15"
+      "date": "2026-12-16"
     },
     {
       "ticker": "SAP.DE",
       "triggers": [
+        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
         "Baisse ≥10 % sur un mois"
       ],
-      "date": "2026-12-15"
+      "date": "2026-12-16"
     },
     {
       "ticker": "EL.PA",
       "triggers": [
+        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
         "Baisse ≥10 % sur un mois"
       ],
-      "date": "2026-12-15"
+      "date": "2026-12-16"
     },
     {
       "ticker": "MC.PA",
@@ -31,42 +40,50 @@
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-15"
+      "date": "2026-12-16"
     },
     {
       "ticker": "RMS.PA",
       "triggers": [
-        "Baisse ≥10 % sur un mois"
+        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
       ],
-      "date": "2026-12-15"
+      "date": "2026-12-16"
     },
     {
       "ticker": "PUB.PA",
       "triggers": [
+        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-15"
+      "date": "2026-12-16"
+    },
+    {
+      "ticker": "BNP.PA",
+      "triggers": [
+        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
+      ],
+      "date": "2026-12-16"
     },
     {
       "ticker": "GLE.PA",
       "triggers": [
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
       ],
-      "date": "2026-12-15"
+      "date": "2026-12-16"
     },
     {
       "ticker": "SAN.PA",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-15"
+      "date": "2026-12-16"
     },
     {
       "ticker": "ADYEN.AS",
       "triggers": [
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
       ],
-      "date": "2026-12-15"
+      "date": "2026-12-16"
     },
     {
       "ticker": "MSFT",
@@ -124,7 +141,7 @@
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "ticker": "9984.T",
@@ -132,7 +149,7 @@
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
         "Hausse ≥15 % sur un mois"
       ],
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     }
   ],
   "status": "partial",
