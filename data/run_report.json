@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:20:28+00:00",
+  "generated_at": "2026-12-20T01:00:24+00:00",
   "universe_count": 36,
   "updated_price_count": 34,
   "failed_price_count": 2,
@@ -9,7 +9,7 @@
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "ticker": "EL.PA",
@@ -17,7 +17,7 @@
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
         "Baisse ≥10 % sur un mois"
       ],
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "ticker": "MC.PA",
@@ -25,64 +25,57 @@
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-17"
-    },
-    {
-      "ticker": "RMS.PA",
-      "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
-      ],
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "ticker": "PUB.PA",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "ticker": "SAN.PA",
       "triggers": [
+        "Hausse ≥15 % sur un mois",
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "ticker": "ASML.AS",
       "triggers": [
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
       ],
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "ticker": "MSFT",
       "triggers": [
         "Baisse ≥10 % sur un mois"
       ],
-      "date": "2026-12-17"
+      "date": "2026-12-18"
+    },
+    {
+      "ticker": "GOOGL",
+      "triggers": [
+        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
+      ],
+      "date": "2026-12-18"
     },
     {
       "ticker": "ADBE",
       "triggers": [
-        "Baisse ≥10 % sur un mois",
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-17"
-    },
-    {
-      "ticker": "DHR",
-      "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
-      ],
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "ticker": "TSM",
       "triggers": [
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
       ],
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     {
       "ticker": "6758.T",
