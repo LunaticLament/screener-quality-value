@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:21:30+00:00",
+  "generated_at": "2026-12-23T02:24:34+00:00",
   "universe_count": 36,
   "updated_price_count": 34,
   "failed_price_count": 2,
@@ -7,9 +7,10 @@
     {
       "ticker": "DG.PA",
       "triggers": [
+        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-18"
+      "date": "2026-12-21"
     },
     {
       "ticker": "EL.PA",
@@ -17,37 +18,35 @@
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
         "Baisse ≥10 % sur un mois"
       ],
-      "date": "2026-12-18"
+      "date": "2026-12-21"
     },
     {
       "ticker": "MC.PA",
       "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-18"
+      "date": "2026-12-21"
     },
     {
       "ticker": "PUB.PA",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-18"
+      "date": "2026-12-21"
     },
     {
       "ticker": "SAN.PA",
       "triggers": [
-        "Hausse ≥15 % sur un mois",
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-18"
+      "date": "2026-12-21"
     },
     {
       "ticker": "ASML.AS",
       "triggers": [
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
       ],
-      "date": "2026-12-18"
+      "date": "2026-12-21"
     },
     {
       "ticker": "MSFT",
@@ -92,18 +91,11 @@
       "date": "2026-12-21"
     },
     {
-      "ticker": "005930.KS",
-      "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
-      ],
-      "date": "2026-12-22"
-    },
-    {
       "ticker": "6758.T",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-22"
+      "date": "2026-12-23"
     },
     {
       "ticker": "9984.T",
@@ -111,7 +103,7 @@
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
         "Hausse ≥15 % sur un mois"
       ],
-      "date": "2026-12-22"
+      "date": "2026-12-23"
     }
   ],
   "status": "partial",
