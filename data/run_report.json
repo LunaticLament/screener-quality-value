@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:24:34+00:00",
+  "generated_at": "2026-12-24T02:41:06+00:00",
   "universe_count": 36,
   "updated_price_count": 34,
   "failed_price_count": 2,
@@ -7,95 +7,86 @@
     {
       "ticker": "DG.PA",
       "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-21"
-    },
-    {
-      "ticker": "EL.PA",
-      "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
-        "Baisse ≥10 % sur un mois"
-      ],
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     {
       "ticker": "MC.PA",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     {
       "ticker": "PUB.PA",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-21"
+      "date": "2026-12-22"
+    },
+    {
+      "ticker": "GLE.PA",
+      "triggers": [
+        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
+      ],
+      "date": "2026-12-22"
     },
     {
       "ticker": "SAN.PA",
       "triggers": [
-        "FCF yield historique ≥6 % (non normalisé)"
+        "Hausse ≥15 % sur un mois"
       ],
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     {
-      "ticker": "ASML.AS",
+      "ticker": "ADYEN.AS",
       "triggers": [
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
       ],
-      "date": "2026-12-21"
+      "date": "2026-12-22"
     },
     {
       "ticker": "MSFT",
       "triggers": [
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
       ],
-      "date": "2026-12-21"
+      "date": "2026-12-23"
     },
     {
       "ticker": "GOOGL",
       "triggers": [
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
       ],
-      "date": "2026-12-21"
+      "date": "2026-12-23"
     },
     {
       "ticker": "AMZN",
       "triggers": [
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
       ],
-      "date": "2026-12-21"
+      "date": "2026-12-23"
+    },
+    {
+      "ticker": "V",
+      "triggers": [
+        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
+      ],
+      "date": "2026-12-23"
     },
     {
       "ticker": "ADBE",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-21"
-    },
-    {
-      "ticker": "DHR",
-      "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
-      ],
-      "date": "2026-12-21"
-    },
-    {
-      "ticker": "TSM",
-      "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
-      ],
-      "date": "2026-12-21"
+      "date": "2026-12-23"
     },
     {
       "ticker": "6758.T",
       "triggers": [
-        "FCF yield historique ≥6 % (non normalisé)"
+        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
       ],
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
       "ticker": "9984.T",
@@ -103,7 +94,7 @@
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause",
         "Hausse ≥15 % sur un mois"
       ],
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     }
   ],
   "status": "partial",

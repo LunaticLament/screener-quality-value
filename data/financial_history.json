@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:24:34+00:00",
+  "generated_at": "2026-12-24T02:41:06+00:00",
   "companies": {
     "AI.PA": {
       "ticker": "AI.PA",
@@ -457,7 +457,7 @@
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
       "source_url": "https://finance.yahoo.com/quote/SAN.PA/financials/",
-      "fetched_at": "2026-12-22T03:21:34+00:00",
+      "fetched_at": "2026-12-24T02:41:08+00:00",
       "limitations": [
         "États non rapprochés aux documents réglementaires",
         "Historique potentiellement limité à 4 exercices"
@@ -541,7 +541,7 @@
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
       "source_url": "https://finance.yahoo.com/quote/ADYEN.AS/financials/",
-      "fetched_at": "2026-12-18T01:30:51+00:00",
+      "fetched_at": "2026-12-24T02:41:09+00:00",
       "limitations": [
         "États non rapprochés aux documents réglementaires",
         "Historique potentiellement limité à 4 exercices"
@@ -553,28 +553,28 @@
         "2022-12-31": {
           "cfo": 11907000000.0,
           "capex": -5361000000.0,
-          "diluted_shares": null,
+          "diluted_shares": 2709000000.0,
           "revenue": 94780000000.0,
           "sbc": 128000000.0
         },
         "2023-12-31": {
           "cfo": 15941000000.0,
           "capex": -6203000000.0,
-          "diluted_shares": null,
+          "diluted_shares": 2648000000.0,
           "revenue": 93351000000.0,
           "sbc": 142000000.0
         },
         "2024-12-31": {
           "cfo": 16675000000.0,
           "capex": -5963000000.0,
-          "diluted_shares": null,
+          "diluted_shares": 2599000000.0,
           "revenue": 91720000000.0,
           "sbc": 116000000.0
         },
         "2025-12-31": {
           "cfo": 15904000000.0,
           "capex": -4911000000.0,
-          "diluted_shares": null,
+          "diluted_shares": 2576000000.0,
           "revenue": 89885000000.0,
           "sbc": 134000000.0
         }
@@ -583,7 +583,7 @@
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
       "source_url": "https://finance.yahoo.com/quote/NESN.SW/financials/",
-      "fetched_at": "2026-12-17T02:29:12+00:00",
+      "fetched_at": "2026-12-24T02:41:10+00:00",
       "limitations": [
         "États non rapprochés aux documents réglementaires",
         "Historique potentiellement limité à 4 exercices"
@@ -667,7 +667,7 @@
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
       "source_url": "https://finance.yahoo.com/quote/MSFT/financials/",
-      "fetched_at": "2026-12-23T02:24:37+00:00",
+      "fetched_at": "2026-12-24T02:41:11+00:00",
       "limitations": [
         "États non rapprochés aux documents réglementaires",
         "Historique potentiellement limité à 4 exercices"
@@ -709,7 +709,7 @@
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
       "source_url": "https://finance.yahoo.com/quote/GOOGL/financials/",
-      "fetched_at": "2026-12-23T02:24:38+00:00",
+      "fetched_at": "2026-12-24T02:41:12+00:00",
       "limitations": [
         "États non rapprochés aux documents réglementaires",
         "Historique potentiellement limité à 4 exercices"
@@ -751,7 +751,7 @@
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
       "source_url": "https://finance.yahoo.com/quote/AMZN/financials/",
-      "fetched_at": "2026-12-23T02:24:39+00:00",
+      "fetched_at": "2026-12-24T02:41:12+00:00",
       "limitations": [
         "États non rapprochés aux documents réglementaires",
         "Historique potentiellement limité à 4 exercices"
@@ -793,7 +793,7 @@
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
       "source_url": "https://finance.yahoo.com/quote/V/financials/",
-      "fetched_at": "2026-12-22T03:21:36+00:00",
+      "fetched_at": "2026-12-24T02:41:13+00:00",
       "limitations": [
         "États non rapprochés aux documents réglementaires",
         "Historique potentiellement limité à 4 exercices"
@@ -1106,28 +1106,28 @@
         "2023-03-31": {
           "cfo": 314691000000.0,
           "capex": -613635000000.0,
-          "diluted_shares": null,
+          "diluted_shares": 6206889000.0,
           "revenue": 10974373000000.0,
           "sbc": null
         },
         "2024-03-31": {
           "cfo": 1373213000000.0,
           "capex": -605779000000.0,
-          "diluted_shares": null,
+          "diluted_shares": 6176655000.0,
           "revenue": 11260037000000.0,
           "sbc": null
         },
         "2025-03-31": {
           "cfo": 2321675000000.0,
           "capex": -620985000000.0,
-          "diluted_shares": null,
+          "diluted_shares": 6075064000.0,
           "revenue": 12034917000000.0,
           "sbc": null
         },
         "2026-03-31": {
           "cfo": 1945617000000.0,
           "capex": -457681000000.0,
-          "diluted_shares": null,
+          "diluted_shares": 6013190000.0,
           "revenue": 12479620000000.0,
           "sbc": null
         }
@@ -1136,7 +1136,7 @@
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
       "source_url": "https://finance.yahoo.com/quote/6758.T/financials/",
-      "fetched_at": "2026-12-17T02:29:16+00:00",
+      "fetched_at": "2026-12-24T02:41:14+00:00",
       "limitations": [
         "États non rapprochés aux documents réglementaires",
         "Historique potentiellement limité à 4 exercices"
