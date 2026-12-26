@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:37:03+00:00",
+  "generated_at": "2026-12-26T02:22:11+00:00",
   "universe_count": 36,
   "updated_price_count": 34,
   "failed_price_count": 2,
@@ -9,24 +9,10 @@
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-23"
-    },
-    {
-      "ticker": "SU.PA",
-      "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
-      ],
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
       "ticker": "SAP.DE",
-      "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
-      ],
-      "date": "2026-12-23"
-    },
-    {
-      "ticker": "LR.PA",
       "triggers": [
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
       ],
@@ -37,42 +23,42 @@
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
       "ticker": "PUB.PA",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
       "ticker": "BNP.PA",
       "triggers": [
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
       ],
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
       "ticker": "GLE.PA",
       "triggers": [
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
       ],
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
       "ticker": "CS.PA",
       "triggers": [
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
       ],
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
       "ticker": "ADYEN.AS",
       "triggers": [
         "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
       ],
-      "date": "2026-12-23"
+      "date": "2026-12-24"
     },
     {
       "ticker": "MSFT",
@@ -108,6 +94,13 @@
         "FCF yield historique ≥6 % (non normalisé)"
       ],
       "date": "2026-12-24"
+    },
+    {
+      "ticker": "6758.T",
+      "triggers": [
+        "FCF yield historique ≥6 % (non normalisé)"
+      ],
+      "date": "2026-12-25"
     },
     {
       "ticker": "9984.T",
