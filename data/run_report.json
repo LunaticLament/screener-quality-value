@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:31:57+00:00",
+  "generated_at": "2026-12-28T02:10:56+00:00",
   "universe_count": 36,
   "updated_price_count": 34,
   "failed_price_count": 2,
@@ -100,14 +100,14 @@
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-25"
+      "date": "2026-12-28"
     },
     {
       "ticker": "9984.T",
       "triggers": [
         "Hausse ≥15 % sur un mois"
       ],
-      "date": "2026-12-25"
+      "date": "2026-12-28"
     }
   ],
   "status": "partial",
