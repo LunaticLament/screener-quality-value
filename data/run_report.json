@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:10:56+00:00",
+  "generated_at": "2026-12-29T04:14:42+00:00",
   "universe_count": 36,
   "updated_price_count": 34,
   "failed_price_count": 2,
@@ -10,13 +10,6 @@
         "FCF yield historique ≥6 % (non normalisé)"
       ],
       "date": "2026-12-24"
-    },
-    {
-      "ticker": "SAP.DE",
-      "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
-      ],
-      "date": "2026-12-23"
     },
     {
       "ticker": "MC.PA",
@@ -54,50 +47,9 @@
       "date": "2026-12-24"
     },
     {
-      "ticker": "ADYEN.AS",
-      "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
-      ],
-      "date": "2026-12-24"
-    },
-    {
-      "ticker": "MSFT",
-      "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
-      ],
-      "date": "2026-12-24"
-    },
-    {
-      "ticker": "AMZN",
-      "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
-      ],
-      "date": "2026-12-24"
-    },
-    {
-      "ticker": "V",
-      "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
-      ],
-      "date": "2026-12-24"
-    },
-    {
-      "ticker": "MA",
-      "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
-      ],
-      "date": "2026-12-24"
-    },
-    {
       "ticker": "ADBE",
       "triggers": [
-        "FCF yield historique ≥6 % (non normalisé)"
-      ],
-      "date": "2026-12-24"
-    },
-    {
-      "ticker": "6758.T",
-      "triggers": [
+        "Baisse ≥10 % sur un mois",
         "FCF yield historique ≥6 % (non normalisé)"
       ],
       "date": "2026-12-28"
@@ -107,7 +59,7 @@
       "triggers": [
         "Hausse ≥15 % sur un mois"
       ],
-      "date": "2026-12-28"
+      "date": "2026-12-29"
     }
   ],
   "status": "partial",
