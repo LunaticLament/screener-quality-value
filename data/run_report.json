@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:14:42+00:00",
+  "generated_at": "2026-12-30T02:43:45+00:00",
   "universe_count": 36,
   "updated_price_count": 34,
   "failed_price_count": 2,
@@ -9,42 +9,21 @@
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     {
       "ticker": "MC.PA",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     {
       "ticker": "PUB.PA",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-24"
-    },
-    {
-      "ticker": "BNP.PA",
-      "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
-      ],
-      "date": "2026-12-24"
-    },
-    {
-      "ticker": "GLE.PA",
-      "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
-      ],
-      "date": "2026-12-24"
-    },
-    {
-      "ticker": "CS.PA",
-      "triggers": [
-        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
-      ],
-      "date": "2026-12-24"
+      "date": "2026-12-28"
     },
     {
       "ticker": "ADBE",
@@ -52,14 +31,14 @@
         "Baisse ≥10 % sur un mois",
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-28"
+      "date": "2026-12-29"
     },
     {
       "ticker": "9984.T",
       "triggers": [
         "Hausse ≥15 % sur un mois"
       ],
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     }
   ],
   "status": "partial",
