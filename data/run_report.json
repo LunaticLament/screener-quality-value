@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:45:24+00:00",
+  "generated_at": "2027-01-01T02:45:52+00:00",
   "universe_count": 36,
   "updated_price_count": 34,
   "failed_price_count": 2,
@@ -9,29 +9,42 @@
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     {
       "ticker": "MC.PA",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     {
       "ticker": "PUB.PA",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-29"
+      "date": "2026-12-30"
+    },
+    {
+      "ticker": "NOVO-B.CO",
+      "triggers": [
+        "Variation sur cinq séances ≥5 % en valeur absolue — analyser la cause"
+      ],
+      "date": "2026-12-30"
     },
     {
       "ticker": "ADBE",
       "triggers": [
-        "Baisse ≥10 % sur un mois",
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-30"
+      "date": "2026-12-31"
+    },
+    {
+      "ticker": "TSM",
+      "triggers": [
+        "Baisse ≥10 % sur un mois"
+      ],
+      "date": "2026-12-31"
     },
     {
       "ticker": "9984.T",

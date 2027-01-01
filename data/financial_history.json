@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:45:24+00:00",
+  "generated_at": "2027-01-01T02:45:53+00:00",
   "companies": {
     "AI.PA": {
       "ticker": "AI.PA",
@@ -37,7 +37,7 @@
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
       "source_url": "https://finance.yahoo.com/quote/AI.PA/financials/",
-      "fetched_at": "2026-12-25T02:37:04+00:00",
+      "fetched_at": "2027-01-01T02:45:53+00:00",
       "limitations": [
         "États non rapprochés aux documents réglementaires",
         "Historique potentiellement limité à 4 exercices"
@@ -121,7 +121,7 @@
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
       "source_url": "https://finance.yahoo.com/quote/SU.PA/financials/",
-      "fetched_at": "2026-12-25T02:37:04+00:00",
+      "fetched_at": "2027-01-01T02:45:54+00:00",
       "limitations": [
         "États non rapprochés aux documents réglementaires",
         "Historique potentiellement limité à 4 exercices"
@@ -205,7 +205,7 @@
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
       "source_url": "https://finance.yahoo.com/quote/LR.PA/financials/",
-      "fetched_at": "2026-12-25T02:37:04+00:00",
+      "fetched_at": "2027-01-01T02:45:54+00:00",
       "limitations": [
         "États non rapprochés aux documents réglementaires",
         "Historique potentiellement limité à 4 exercices"
@@ -289,7 +289,7 @@
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
       "source_url": "https://finance.yahoo.com/quote/OR.PA/financials/",
-      "fetched_at": "2026-12-25T02:37:05+00:00",
+      "fetched_at": "2027-01-01T02:45:55+00:00",
       "limitations": [
         "États non rapprochés aux documents réglementaires",
         "Historique potentiellement limité à 4 exercices"
@@ -415,7 +415,7 @@
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
       "source_url": "https://finance.yahoo.com/quote/PUB.PA/financials/",
-      "fetched_at": "2026-12-25T02:37:05+00:00",
+      "fetched_at": "2027-01-01T02:45:55+00:00",
       "limitations": [
         "États non rapprochés aux documents réglementaires",
         "Historique potentiellement limité à 4 exercices"
@@ -625,7 +625,7 @@
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
       "source_url": "https://finance.yahoo.com/quote/NOVO-B.CO/financials/",
-      "fetched_at": "2026-12-28T02:10:59+00:00",
+      "fetched_at": "2027-01-01T02:45:56+00:00",
       "limitations": [
         "États non rapprochés aux documents réglementaires",
         "Historique potentiellement limité à 4 exercices"
@@ -877,7 +877,7 @@
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
       "source_url": "https://finance.yahoo.com/quote/SPGI/financials/",
-      "fetched_at": "2026-12-25T02:37:07+00:00",
+      "fetched_at": "2027-01-01T02:45:56+00:00",
       "limitations": [
         "États non rapprochés aux documents réglementaires",
         "Historique potentiellement limité à 4 exercices"
@@ -926,7 +926,7 @@
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
       "source_url": "https://finance.yahoo.com/quote/COST/financials/",
-      "fetched_at": "2026-12-25T02:37:08+00:00",
+      "fetched_at": "2027-01-01T02:45:56+00:00",
       "limitations": [
         "États non rapprochés aux documents réglementaires",
         "Historique potentiellement limité à 4 exercices"
@@ -1052,7 +1052,7 @@
       "source_type": "secondary",
       "source_name": "Yahoo Finance, séries agrégées via yfinance",
       "source_url": "https://finance.yahoo.com/quote/TSM/financials/",
-      "fetched_at": "2026-12-30T02:43:50+00:00",
+      "fetched_at": "2027-01-01T02:45:57+00:00",
       "limitations": [
         "États non rapprochés aux documents réglementaires",
         "Historique potentiellement limité à 4 exercices"
