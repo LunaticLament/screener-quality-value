@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:45:52+00:00",
+  "generated_at": "2027-01-02T02:43:13+00:00",
   "universe_count": 36,
   "updated_price_count": 34,
   "failed_price_count": 2,
@@ -9,21 +9,21 @@
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "ticker": "MC.PA",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "ticker": "PUB.PA",
       "triggers": [
         "FCF yield historique ≥6 % (non normalisé)"
       ],
-      "date": "2026-12-30"
+      "date": "2026-12-31"
     },
     {
       "ticker": "NOVO-B.CO",
